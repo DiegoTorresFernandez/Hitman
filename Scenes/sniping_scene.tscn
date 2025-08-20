@@ -1,0 +1,107 @@
+[gd_scene load_steps=14 format=3 uid="uid://dvs6y00pjc7pp"]
+
+[ext_resource type="Script" uid="uid://cipj2f6oxa7hf" path="res://Scripts/2dplayer_camera.gd" id="1_q5ve6"]
+[ext_resource type="PackedScene" uid="uid://4wecf55hcimb" path="res://Scenes/load_fade.tscn" id="2_pcbtd"]
+[ext_resource type="Texture2D" uid="uid://d3klarxjt675x" path="res://Images/Washee.png" id="2_xvwub"]
+[ext_resource type="Texture2D" uid="uid://drw7pcemttq8" path="res://Images/tempback.jpg" id="3_dfw7y"]
+[ext_resource type="Texture2D" uid="uid://7phe7grfut7h" path="res://Images/scope.png" id="3_pcbtd"]
+[ext_resource type="Texture2D" uid="uid://w3p7utvx4qpc" path="res://Images/scopering.png" id="4_dfw7y"]
+[ext_resource type="Script" uid="uid://4r0ynkqj2ftq" path="res://Scripts/npc_move.gd" id="4_pcbtd"]
+[ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="5_ntmd4"]
+[ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="9_ntmd4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wkve8"]
+size = Vector2(132, 483)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wkve8"]
+radius = 2.19998
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nsw13"]
+shader = ExtResource("5_ntmd4")
+shader_parameter/target_width = 640.0
+shader_parameter/target_height = 360.0
+shader_parameter/colors_per_channel = 8.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_q127r"]
+size = Vector2(1920, 1080)
+center_offset = Vector3(960, 540, 0)
+
+[node name="Sniping Scene" type="Node2D"]
+
+[node name="2dPlayer Camera" type="Camera2D" parent="."]
+offset = Vector2(960, 540)
+script = ExtResource("1_q5ve6")
+
+[node name="Load Fade" parent="2dPlayer Camera" instance=ExtResource("2_pcbtd")]
+
+[node name="Tempback" type="Sprite2D" parent="."]
+position = Vector2(960.5, 540.5)
+scale = Vector2(2.61005, 2.9375)
+texture = ExtResource("3_dfw7y")
+
+[node name="Washee" type="Sprite2D" parent="."]
+position = Vector2(945, 718)
+texture = ExtResource("2_xvwub")
+script = ExtResource("4_pcbtd")
+
+[node name="TARGET" type="StaticBody2D" parent="Washee"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Washee/TARGET"]
+position = Vector2(4, -4.5)
+shape = SubResource("RectangleShape2D_wkve8")
+
+[node name="Crosshair" type="Sprite2D" parent="."]
+position = Vector2(960, 552)
+scale = Vector2(5, 5)
+texture = ExtResource("3_pcbtd")
+
+[node name="ColorRect" type="ColorRect" parent="Crosshair"]
+offset_left = -390.0
+offset_top = -75.0
+offset_right = -75.0
+offset_bottom = 75.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="Crosshair"]
+offset_left = 75.2
+offset_top = -75.0
+offset_right = 390.2
+offset_bottom = 75.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="Crosshair"]
+offset_left = -390.0
+offset_top = 75.0
+offset_right = 390.0
+offset_bottom = 225.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="Crosshair"]
+offset_left = -389.6
+offset_top = -225.0
+offset_right = 390.4
+offset_bottom = -75.0
+color = Color(0, 0, 0, 1)
+
+[node name="Hitbox" type="Area2D" parent="Crosshair"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Crosshair/Hitbox"]
+shape = SubResource("CircleShape2D_wkve8")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="Crosshair"]
+offset_left = -86.6
+offset_top = -88.0
+offset_right = 88.4
+offset_bottom = 87.0
+fill_mode = 4
+texture_under = ExtResource("4_dfw7y")
+texture_progress = ExtResource("4_dfw7y")
+tint_under = Color(0, 0, 0, 1)
+tint_progress = Color(0.314316, 0.314316, 0.314316, 1)
+
+[node name="Shader" type="MeshInstance2D" parent="."]
+material = SubResource("ShaderMaterial_nsw13")
+mesh = SubResource("QuadMesh_q127r")
+
+[node name="Gunshot" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_ntmd4")

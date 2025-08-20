@@ -1,0 +1,26 @@
+[gd_scene load_steps=6 format=3 uid="uid://rgjrinvkijdm"]
+
+[ext_resource type="Script" uid="uid://dj3gh2de5tx6a" path="res://Scripts/player_camera.gd" id="1_agiyq"]
+[ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="2_1l5io"]
+[ext_resource type="PackedScene" uid="uid://4wecf55hcimb" path="res://Scenes/load_fade.tscn" id="3_273u0"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_273u0"]
+shader = ExtResource("2_1l5io")
+shader_parameter/target_width = 640.0
+shader_parameter/target_height = 360.0
+shader_parameter/colors_per_channel = 8.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_002bh"]
+size = Vector2(1920, 1080)
+center_offset = Vector3(960, 540, 0)
+
+[node name="Player Camera" type="Camera3D"]
+script = ExtResource("1_agiyq")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Shader" type="MeshInstance2D" parent="CanvasLayer"]
+material = SubResource("ShaderMaterial_273u0")
+mesh = SubResource("QuadMesh_002bh")
+
+[node name="Load Fade" parent="CanvasLayer" instance=ExtResource("3_273u0")]
