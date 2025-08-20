@@ -72,7 +72,6 @@ func fire():
 		elif object.name == "NPC":
 			result = "Innocent Killed."
 			GlobalSignal.emit_signal("kill", object)
-	await wait(3)
 	$"Load Fade".fade_in()
 	await wait(1)
 	$CanvasLayer.show()

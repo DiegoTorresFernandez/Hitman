@@ -1,14 +1,15 @@
-[gd_scene load_steps=13 format=3 uid="uid://dvs6y00pjc7pp"]
+[gd_scene load_steps=11 format=3 uid="uid://dvs6y00pjc7pp"]
 
-[ext_resource type="Script" uid="uid://cipj2f6oxa7hf" path="res://Scripts/2dplayer_camera.gd" id="1_q5ve6"]
-[ext_resource type="PackedScene" uid="uid://4wecf55hcimb" path="res://Scenes/load_fade.tscn" id="2_pcbtd"]
-[ext_resource type="Texture2D" uid="uid://7phe7grfut7h" path="res://Images/scope.png" id="3_pcbtd"]
-[ext_resource type="Texture2D" uid="uid://w3p7utvx4qpc" path="res://Images/scopering.png" id="4_dfw7y"]
+[ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2d_player_camera.tscn" id="1_pcbtd"]
+[ext_resource type="PackedScene" uid="uid://dm3edusjs8g88" path="res://Scenes/crosshair.tscn" id="5_dfw7y"]
 [ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="5_ntmd4"]
-[ext_resource type="Texture2D" uid="uid://blv8poql4hst6" path="res://Images/pexels-photo-378570-615221340.jpeg" id="5_qk4kp"]
+[ext_resource type="Texture2D" uid="uid://b7vmrnj1wsh33" path="res://Images/penthouse.png" id="5_qk4kp"]
 [ext_resource type="PackedScene" uid="uid://b4vne6rfcxsoc" path="res://Scenes/sniping_character.tscn" id="6_ntmd4"]
-[ext_resource type="FontFile" uid="uid://c4tewwkjo5g8b" path="res://Fonts/Xabisom-4n2v9.otf" id="8_qk4kp"]
+[ext_resource type="Texture2D" uid="uid://b8lunnme1fp3l" path="res://Images/skyscra.png" id="7_qk4kp"]
 [ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="9_ntmd4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qk4kp"]
+size = Vector2(1382.22, 1636.44)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_nsw13"]
 shader = ExtResource("5_ntmd4")
@@ -20,98 +21,46 @@ shader_parameter/colors_per_channel = 8.0
 size = Vector2(1920, 1080)
 center_offset = Vector3(960, 540, 0)
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_wkve8"]
-radius = 2.19998
-
 [node name="Sniping Scene" type="Node2D"]
 
-[node name="2dPlayer Camera" type="Camera2D" parent="."]
-offset = Vector2(960, 540)
-script = ExtResource("1_q5ve6")
+[node name="2dPlayer Camera" parent="." instance=ExtResource("1_pcbtd")]
 
-[node name="Load Fade" parent="2dPlayer Camera" instance=ExtResource("2_pcbtd")]
+[node name="Action" type="Node2D" parent="."]
+position = Vector2(794, 275)
+scale = Vector2(0.45, 0.45)
 
-[node name="CanvasLayer" type="CanvasLayer" parent="2dPlayer Camera"]
-visible = false
-
-[node name="Final Text" type="RichTextLabel" parent="2dPlayer Camera/CanvasLayer"]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -960.0
-offset_top = -540.0
-offset_right = 960.0
-offset_bottom = 540.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_fonts/normal_font = ExtResource("8_qk4kp")
-theme_override_font_sizes/normal_font_size = 200
-text = "Target"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Shader" type="MeshInstance2D" parent="2dPlayer Camera/CanvasLayer"]
-material = SubResource("ShaderMaterial_nsw13")
-mesh = SubResource("QuadMesh_q127r")
-
-[node name="Tempback" type="Sprite2D" parent="."]
-position = Vector2(960, 540)
-scale = Vector2(0.377358, 0.332001)
+[node name="Background" type="Sprite2D" parent="Action"]
+position = Vector2(-344.445, 218.889)
+scale = Vector2(1.5, 1.5)
 texture = ExtResource("5_qk4kp")
 
-[node name="NPC" parent="." instance=ExtResource("6_ntmd4")]
-position = Vector2(576, 487)
+[node name="NPC" parent="Action" instance=ExtResource("6_ntmd4")]
+position = Vector2(-1531.11, 922.222)
+scale = Vector2(2.5, 2.5)
+walk_points = Array[Vector4]([Vector4(1400, 700, 5, 0), Vector4(150, 700, 3, 0)])
+walk_speed = 175.0
 
-[node name="Crosshair" type="Sprite2D" parent="."]
+[node name="ColorRect" type="ColorRect" parent="Action"]
+offset_left = 1111.0
+offset_top = -602.0
+offset_right = 1853.0
+offset_bottom = 1029.0
+color = Color(0.351563, 0.351563, 0.351563, 1)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Action/ColorRect"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/ColorRect/StaticBody2D"]
+position = Vector2(702.333, 808.222)
+shape = SubResource("RectangleShape2D_qk4kp")
+
+[node name="Skyscraperoutside" type="Sprite2D" parent="Action"]
+modulate = Color(1, 1, 1, 0.701961)
+position = Vector2(-70.6949, 217.778)
+scale = Vector2(7.72179, 6.82407)
+texture = ExtResource("7_qk4kp")
+
+[node name="Crosshair" parent="." instance=ExtResource("5_dfw7y")]
 position = Vector2(960, 552)
-scale = Vector2(5, 5)
-texture = ExtResource("3_pcbtd")
-
-[node name="ColorRect" type="ColorRect" parent="Crosshair"]
-offset_left = -390.0
-offset_top = -75.0
-offset_right = -75.0
-offset_bottom = 75.0
-color = Color(0, 0, 0, 1)
-
-[node name="ColorRect2" type="ColorRect" parent="Crosshair"]
-offset_left = 75.2
-offset_top = -75.0
-offset_right = 390.2
-offset_bottom = 75.0
-color = Color(0, 0, 0, 1)
-
-[node name="ColorRect3" type="ColorRect" parent="Crosshair"]
-offset_left = -390.0
-offset_top = 75.0
-offset_right = 390.0
-offset_bottom = 225.0
-color = Color(0, 0, 0, 1)
-
-[node name="ColorRect4" type="ColorRect" parent="Crosshair"]
-offset_left = -389.6
-offset_top = -225.0
-offset_right = 390.4
-offset_bottom = -75.0
-color = Color(0, 0, 0, 1)
-
-[node name="Hitbox" type="Area2D" parent="Crosshair"]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Crosshair/Hitbox"]
-shape = SubResource("CircleShape2D_wkve8")
-
-[node name="TextureProgressBar" type="TextureProgressBar" parent="Crosshair"]
-offset_left = -86.6
-offset_top = -88.0
-offset_right = 88.4
-offset_bottom = 87.0
-fill_mode = 4
-texture_under = ExtResource("4_dfw7y")
-texture_progress = ExtResource("4_dfw7y")
-tint_under = Color(0, 0, 0, 1)
-tint_progress = Color(0.314316, 0.314316, 0.314316, 1)
 
 [node name="Shader" type="MeshInstance2D" parent="."]
 material = SubResource("ShaderMaterial_nsw13")

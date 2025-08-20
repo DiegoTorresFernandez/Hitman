@@ -1,0 +1,47 @@
+[gd_scene load_steps=7 format=3 uid="uid://bakqgjs0f4jq7"]
+
+[ext_resource type="Script" uid="uid://cipj2f6oxa7hf" path="res://Scripts/2dplayer_camera.gd" id="1_pd4dg"]
+[ext_resource type="PackedScene" uid="uid://4wecf55hcimb" path="res://Scenes/load_fade.tscn" id="2_g1qb2"]
+[ext_resource type="FontFile" uid="uid://c4tewwkjo5g8b" path="res://Fonts/Xabisom-4n2v9.otf" id="3_0pd0w"]
+[ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="4_x4cq3"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nsw13"]
+shader = ExtResource("4_x4cq3")
+shader_parameter/target_width = 640.0
+shader_parameter/target_height = 360.0
+shader_parameter/colors_per_channel = 8.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_q127r"]
+size = Vector2(1920, 1080)
+center_offset = Vector3(960, 540, 0)
+
+[node name="2dPlayer Camera" type="Camera2D"]
+offset = Vector2(960, 540)
+script = ExtResource("1_pd4dg")
+
+[node name="Load Fade" parent="." instance=ExtResource("2_g1qb2")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="Final Text" type="RichTextLabel" parent="CanvasLayer"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -960.0
+offset_top = -540.0
+offset_right = 960.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = ExtResource("3_0pd0w")
+theme_override_font_sizes/normal_font_size = 200
+text = "Target"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Shader" type="MeshInstance2D" parent="CanvasLayer"]
+material = SubResource("ShaderMaterial_nsw13")
+mesh = SubResource("QuadMesh_q127r")
