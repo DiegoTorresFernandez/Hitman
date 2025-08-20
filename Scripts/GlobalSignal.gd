@@ -4,6 +4,7 @@ signal toggle_clip()
 signal change_scene(scene_path)
 signal fade_in()
 signal fade_out()
+signal kill(target: CharacterBody2D)
 
 func _ready() -> void:
 	GlobalSignal.connect("change_scene", change_current_scene)

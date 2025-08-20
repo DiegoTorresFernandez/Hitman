@@ -1,10 +1,11 @@
-[gd_scene load_steps=13 format=3 uid="uid://do6k6datss3su"]
+[gd_scene load_steps=15 format=3 uid="uid://do6k6datss3su"]
 
 [ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/player_camera.tscn" id="1_0f027"]
 [ext_resource type="Texture2D" uid="uid://do01ufge0cjhd" path="res://Images/bricks.jpg" id="1_8mm7a"]
 [ext_resource type="Texture2D" uid="uid://bete8xsbssvb7" path="res://Images/wood.jpg" id="1_d5x1h"]
 [ext_resource type="PackedScene" uid="uid://c75mubefos3m7" path="res://Scenes/gun.tscn" id="3_d5x1h"]
 [ext_resource type="PackedScene" uid="uid://cdp7soi1fuv0l" path="res://Scenes/clipboard.tscn" id="3_gyfs4"]
+[ext_resource type="PackedScene" uid="uid://topti5nsvynu" path="res://3D Models/Buildings/low-poly_city_buildings.glb" id="6_6ev3c"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_o3jxj"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
@@ -18,6 +19,8 @@ background_mode = 2
 sky = SubResource("Sky_0f027")
 tonemap_mode = 2
 glow_enabled = true
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hq1ik"]
 albedo_texture = ExtResource("1_8mm7a")
@@ -30,6 +33,10 @@ albedo_texture = ExtResource("1_d5x1h")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_66tet"]
 albedo_texture = ExtResource("1_d5x1h")
+
+[sub_resource type="FogMaterial" id="FogMaterial_iacmt"]
+density = 0.1
+emission = Color(1, 1, 1, 1)
 
 [node name="Main Scene" type="Node3D"]
 
@@ -100,3 +107,11 @@ transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 1.5644, 2.05196, -1.90616)
 
 [node name="Gun" parent="." instance=ExtResource("3_d5x1h")]
 transform = Transform3D(0.979897, -0.0515314, -0.192735, 0, 0.966066, -0.258296, 0.199505, 0.253104, 0.946645, -1.02432, 2.5079, -1.92664)
+
+[node name="FogVolume" type="FogVolume" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.165211, 3.99305, -6.17769)
+size = Vector3(15.1394, 9.88376, 4.02804)
+material = SubResource("FogMaterial_iacmt")
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("6_6ev3c")]
+transform = Transform3D(2.5329, 0, -1.60761, 0, 3, 0, 1.60761, 0, 2.5329, -0.23457, 2.12405, -7.55266)
