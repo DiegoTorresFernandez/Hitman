@@ -14,7 +14,11 @@ var is_pausing := false
 var model_rotation_right = deg_to_rad(90)
 var model_rotation_left = deg_to_rad(-90)
 
+@export var is_target = false
+
 func _ready() -> void:
+	if is_target:
+		self.name = "TARGET"
 	GlobalSignal.connect("kill", die)
 	if walk_points.size() > 0:
 		var start = walk_points[0]
@@ -56,6 +60,7 @@ func _process(delta: float) -> void:
 	model.get_node("AnimationPlayer").play("Walk")
 
 func die(target: CharacterBody2D):
+	print("Comparing ", self, " to ", target)
 	if target == self and not is_dead:
 		is_dead = true
 		model.rotation.y = 0

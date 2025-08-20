@@ -1,0 +1,103 @@
+[gd_scene load_steps=15 format=3 uid="uid://dnvvrw1eqmfig"]
+
+[ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2d_player_camera.tscn" id="1_isgao"]
+[ext_resource type="Texture2D" uid="uid://ypspqo1n7psn" path="res://Images/mansionbackground.png" id="2_aica3"]
+[ext_resource type="PackedScene" uid="uid://b4vne6rfcxsoc" path="res://Scenes/sniping_character.tscn" id="3_aica3"]
+[ext_resource type="Texture2D" uid="uid://cosuwpcu1o7xj" path="res://Images/mansionexterior.png" id="3_isrne"]
+[ext_resource type="PackedScene" uid="uid://dm3edusjs8g88" path="res://Scenes/crosshair.tscn" id="4_urgp0"]
+[ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="5_64c0p"]
+[ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="6_6rvbr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aica3"]
+size = Vector2(1368.89, 2412.22)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_isrne"]
+size = Vector2(300, 888.889)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_urgp0"]
+size = Vector2(335.556, 2408.33)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_64c0p"]
+size = Vector2(1308.89, 575.556)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6rvbr"]
+size = Vector2(3533.33, 200)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ssxna"]
+shader = ExtResource("5_64c0p")
+shader_parameter/target_width = 640.0
+shader_parameter/target_height = 360.0
+shader_parameter/colors_per_channel = 8.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_21v3t"]
+size = Vector2(1920, 1080)
+center_offset = Vector3(960, 540, 0)
+
+[node name="Mansion Sniping" type="Node2D"]
+
+[node name="2dPlayer Camera" parent="." instance=ExtResource("1_isgao")]
+
+[node name="Action" type="Node2D" parent="."]
+scale = Vector2(0.45, 0.45)
+
+[node name="Interior" type="Sprite2D" parent="Action"]
+position = Vector2(2133.33, 1200)
+scale = Vector2(0.555556, 0.555556)
+texture = ExtResource("2_aica3")
+
+[node name="NPC" parent="Action" instance=ExtResource("3_aica3")]
+position = Vector2(4151.11, 831.111)
+scale = Vector2(2, 2)
+walk_points = Array[Vector4]([Vector4(1900, 450, 4, 0), Vector4(1500, 450, 0, 0), Vector4(1500, -50, 0, 0), Vector4(1150, -50, 0, 0), Vector4(1150, 450, 0, 0), Vector4(1350, 450, 3, 180), Vector4(1150, 450, 0, 0), Vector4(1150, 1075, 0, 0), Vector4(350, 1075, 5, 0), Vector4(1450, 1075, 3, 0), Vector4(1150, 1075, 0, 0), Vector4(1150, -50, 0, 0), Vector4(1500, -50, 0, 0), Vector4(1500, 450, 0, 0)])
+is_target = true
+
+[node name="Exterior" type="Sprite2D" parent="Action"]
+position = Vector2(2133.33, 1200)
+scale = Vector2(0.555556, 0.555556)
+texture = ExtResource("3_isrne")
+
+[node name="Node2D" type="Node2D" parent="Action"]
+
+[node name="Wall" type="StaticBody2D" parent="Action/Node2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/Node2D/Wall"]
+position = Vector2(2102.22, 1196.11)
+shape = SubResource("RectangleShape2D_aica3")
+
+[node name="Wall2" type="StaticBody2D" parent="Action/Node2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/Node2D/Wall2"]
+position = Vector2(3358.89, 442.222)
+shape = SubResource("RectangleShape2D_isrne")
+
+[node name="Wall3" type="StaticBody2D" parent="Action/Node2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/Node2D/Wall3"]
+position = Vector2(4101.11, 1198.06)
+shape = SubResource("RectangleShape2D_urgp0")
+
+[node name="Wall4" type="StaticBody2D" parent="Action/Node2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/Node2D/Wall4"]
+position = Vector2(3367.78, 1090)
+shape = SubResource("RectangleShape2D_64c0p")
+
+[node name="Wall5" type="StaticBody2D" parent="Action/Node2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/Node2D/Wall5"]
+position = Vector2(2233.33, 2295.56)
+shape = SubResource("RectangleShape2D_6rvbr")
+
+[node name="Crosshair" parent="." instance=ExtResource("4_urgp0")]
+position = Vector2(960, 552)
+
+[node name="Shader" type="MeshInstance2D" parent="."]
+material = SubResource("ShaderMaterial_ssxna")
+mesh = SubResource("QuadMesh_21v3t")
+
+[node name="Gunshot" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_6rvbr")
+volume_db = -25.0
+
+[node name="Node2D" type="Node2D" parent="."]
+position = Vector2(1366, 936)

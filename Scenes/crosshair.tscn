@@ -1,8 +1,7 @@
-[gd_scene load_steps=5 format=3 uid="uid://dm3edusjs8g88"]
+[gd_scene load_steps=4 format=3 uid="uid://dm3edusjs8g88"]
 
 [ext_resource type="Texture2D" uid="uid://7phe7grfut7h" path="res://Images/scope.png" id="1_aia6a"]
 [ext_resource type="Texture2D" uid="uid://w3p7utvx4qpc" path="res://Images/scopering.png" id="2_x2g2q"]
-[ext_resource type="Texture2D" uid="uid://c8gl5uyce8ml6" path="res://Images/focustext.png" id="3_1shot"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_wkve8"]
 radius = 2.19998
@@ -54,8 +53,3 @@ texture_under = ExtResource("2_x2g2q")
 texture_progress = ExtResource("2_x2g2q")
 tint_under = Color(0, 0, 0, 1)
 tint_progress = Color(0.314316, 0.314316, 0.314316, 1)
-
-[node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(-0.800003, 76.6)
-scale = Vector2(0.144375, 0.12537)
-texture = ExtResource("3_1shot")

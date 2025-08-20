@@ -42,7 +42,8 @@ func _input(event):
 			if selection.name == "PICTURE":
 				GlobalSignal.emit_signal("toggle_clip")
 			elif selection.name == "GUN" and finished_dialogue:
-				GlobalSignal.emit_signal("change_scene", "res://Scenes/sniping_scene.tscn")
+				var next_scene = $"../..".next_scene
+				GlobalSignal.emit_signal("change_scene", next_scene)
 
 func get_selection(mouse_pos: Vector2):
 	var worldspace = get_world_3d().direct_space_state

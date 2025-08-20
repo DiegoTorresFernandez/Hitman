@@ -53,6 +53,7 @@ func _process(delta: float) -> void:
 	var crosshair = $"../Crosshair"
 	crosshair.global_position = crosshair.global_position.lerp(target_position, delta * lag_speed)
 
+
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("LMB"):
 		fire()
@@ -66,12 +67,11 @@ func fire():
 	$"../Gunshot".play()
 	var hits = $"../Crosshair/Hitbox".get_overlapping_bodies()
 	for object in hits:
-		print(object)
 		if object.name == "TARGET":
 			result = "Target Eliminated."
 		elif object.name == "NPC":
 			result = "Innocent Killed."
-			GlobalSignal.emit_signal("kill", object)
+		GlobalSignal.emit_signal("kill", object)
 	$"Load Fade".fade_in()
 	await wait(1)
 	$CanvasLayer.show()

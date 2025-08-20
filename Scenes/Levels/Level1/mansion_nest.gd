@@ -1,5 +1,7 @@
 extends Node3D
 
+var next_scene = "res://Scenes/Levels/Level1/mansion_sniping.tscn"
+
 func _ready() -> void:
 	DialogueManager.show_example_dialogue_balloon(load("res://Dialogue/Mansion.dialogue"))
 	await DialogueManager.dialogue_ended

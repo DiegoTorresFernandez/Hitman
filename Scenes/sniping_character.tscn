@@ -17,7 +17,7 @@ tonemap_mode = 2
 glow_enabled = true
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bqtyx"]
-radius = 29.0
+radius = 36.0
 height = 324.0
 
 [node name="NPC" type="CharacterBody2D"]
@@ -48,5 +48,5 @@ size = 1.60127
 environment = SubResource("Environment_l22eg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-8, -160)
+position = Vector2(0, -160)
 shape = SubResource("CapsuleShape2D_bqtyx")
