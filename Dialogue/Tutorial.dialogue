@@ -1,10 +1,21 @@
 ~ start
-Dispatch: Agent, come in.
+Dispatch: Agent.
 - I'm here.
-	Dispatch: Good. 
+	Dispatch: Good.
 - ...
 	Dispatch: You're not batman. Fucker.
-	Dispatch: Anyways...
-Dispatch: You're in position to take out [speed=0.1]Richard Nixon. [speed=1]I repeat, [speed=0.1]Richard Nixon.
-Dispatch: You should have a picture in the folder I left you.
+	Dispatch: I heard you earlier. Anyways...
+Dispatch: Simple stuff today. Our guy's on his own.
+Dispatch: He's got security outside but they shouldn't be an issue...
+Dispatch: Because we're shooting him. You're supposed to laugh.
+- Just let me do my job.
+	Dispatch: Fine. I'm done with mine.
+- Will they chase me down after?
+	Dispatch: Nah. They'll probably just freak.
+- ...
+	Dispatch: Fuck you. Copy? F[speed=0.25]uuuck You.
+Dispatch: Oh. One more thing.
+Dispatch: I don't remember giving you the target's picture.
+Dispatch: Check the file. Unless you've already lost it...
+Dispatch: Then I'd recommend shooting [speed=0.5]yourself[speed=1] instead.
 => END
