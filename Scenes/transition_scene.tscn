@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://dp48x1x4r38v7"]
-
-[node name="Transition Scene" type="Node2D"]
-
-[node name="ColorRect" type="ColorRect" parent="."]
-offset_right = 1920.0
-offset_bottom = 1080.0
-color = Color(0, 0, 0, 1)

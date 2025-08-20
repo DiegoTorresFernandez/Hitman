@@ -1,0 +1,34 @@
+~ start
+Dispatch: Hey. I'm guessing you saw the news?
+- No.
+	Dispatch: Well. Shit...
+- ...
+	Dispatch: Yeah. I can't blame you for being mad.
+Dispatch: I didnt know he was a... 
+Dispatch: You know what?
+Dispatch: I'm mad too.
+Dispatch: How the [speed=0.2]fuck[speed=1] was I supposed to know this guy was some third-rate politician?
+Dispatch: I'm sorry, but if your name doesnt pop up on a google search, do you really even matter?
+Dispatch: No offense to you, of course. 
+- None taken.
+	Dispatch: Thanks.
+- Do your homework next time.
+	Dispatch: Yeah, go fuck yourself.
+- ...
+	Dispatch: Okay. I get it.
+Dispatch: At least you're still here.
+Dispatch: You're already used to staying low...
+Dispatch: But it's not the same when the government's got a bounty on your head.
+Dispatch: Just be careful.
+- Stop wasting my time.
+	Dispatch: Okay.
+- What's the job?
+	Dispatch: I've got it right here.
+- ...
+	Dispatch: I'll spare you the usual jargon.
+	Dispatch: Just kill the old man.
+	=> END
+Dispatch: Just one guy. Old. Rich. Like, strapped to the teeth.
+Dispatch: Actually vetted. Not a politican.
+Dispatch: Good luck.
+=> END

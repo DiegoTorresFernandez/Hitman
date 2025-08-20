@@ -10,16 +10,14 @@ extends Camera3D
 var pitch := 0.0  # Vertical rotation accumulator
 var yaw := 0.0    # Horizontal rotation accumulator
 
-var finished_dialogue = true #true so I can skip lol
+var finished_dialogue = true #true to skip
 
 func _ready():
+	GlobalSignal.connect("dialogue_done", wait_for_dialogue)
 	# Initialize yaw and pitch from current rotation
 	pitch = basis.get_euler().x
 	yaw = basis.get_euler().y
-	
-	DialogueManager.show_example_dialogue_balloon(load("res://Dialogue/Tutorial.dialogue"))
-	await DialogueManager.dialogue_ended
-	finished_dialogue = true
+
 
 func _process(delta):
 	var viewport_size := get_viewport().get_visible_rect().size
@@ -55,3 +53,7 @@ func get_selection(mouse_pos: Vector2):
 		return result.collider
 	else:
 		return null
+
+
+func wait_for_dialogue():
+	finished_dialogue = true

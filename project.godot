@@ -11,7 +11,6 @@ config_version=5
 [application]
 
 config/name="Hitman"
-run/main_scene="res://Scenes/main_scene.tscn"
 config/features=PackedStringArray("4.4", "Forward Plus")
 
 [autoload]
@@ -44,7 +43,7 @@ RMB={
 
 [internationalization]
 
-locale/translations_pot_files=PackedStringArray("res://Dialogue/Tutorial.dialogue")
+locale/translations_pot_files=PackedStringArray("res://Dialogue/Tutorial.dialogue", "res://Dialogue/Mansion.dialogue")
 
 [parley]
 

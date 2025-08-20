@@ -1,44 +1,46 @@
-[gd_scene load_steps=15 format=3 uid="uid://do6k6datss3su"]
+[gd_scene load_steps=16 format=3 uid="uid://or8dnci1hwts"]
 
-[ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/player_camera.tscn" id="1_0f027"]
-[ext_resource type="Texture2D" uid="uid://do01ufge0cjhd" path="res://Images/bricks.jpg" id="1_8mm7a"]
-[ext_resource type="Texture2D" uid="uid://bete8xsbssvb7" path="res://Images/wood.jpg" id="1_d5x1h"]
-[ext_resource type="PackedScene" uid="uid://c75mubefos3m7" path="res://Scenes/gun.tscn" id="3_d5x1h"]
-[ext_resource type="PackedScene" uid="uid://cdp7soi1fuv0l" path="res://Scenes/clipboard.tscn" id="3_gyfs4"]
-[ext_resource type="PackedScene" uid="uid://topti5nsvynu" path="res://3D Models/Buildings/low-poly_city_buildings.glb" id="6_6ev3c"]
+[ext_resource type="Texture2D" uid="uid://do01ufge0cjhd" path="res://Images/bricks.jpg" id="1_1b8qt"]
+[ext_resource type="Script" uid="uid://bt6h2y1fyf5go" path="res://Scenes/Levels/Tutorial/tutorial_nest.gd" id="1_dycfa"]
+[ext_resource type="Texture2D" uid="uid://bete8xsbssvb7" path="res://Images/wood.jpg" id="2_3eckg"]
+[ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/player_camera.tscn" id="3_oj0dl"]
+[ext_resource type="PackedScene" uid="uid://cdp7soi1fuv0l" path="res://Scenes/clipboard.tscn" id="4_onkgu"]
+[ext_resource type="PackedScene" uid="uid://c75mubefos3m7" path="res://Scenes/gun.tscn" id="5_0ccsh"]
+[ext_resource type="PackedScene" uid="uid://topti5nsvynu" path="res://3D Models/Buildings/low-poly_city_buildings.glb" id="6_fo5n2"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_o3jxj"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
 ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
 
-[sub_resource type="Sky" id="Sky_0f027"]
+[sub_resource type="Sky" id="Sky_knpfn"]
 sky_material = SubResource("ProceduralSkyMaterial_o3jxj")
 
 [sub_resource type="Environment" id="Environment_2c62f"]
 background_mode = 2
-sky = SubResource("Sky_0f027")
+sky = SubResource("Sky_knpfn")
 tonemap_mode = 2
 glow_enabled = true
 volumetric_fog_enabled = true
 volumetric_fog_density = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hq1ik"]
-albedo_texture = ExtResource("1_8mm7a")
+albedo_texture = ExtResource("1_1b8qt")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d5x1h"]
-albedo_texture = ExtResource("1_d5x1h")
+albedo_texture = ExtResource("2_3eckg")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nfk4m"]
-albedo_texture = ExtResource("1_d5x1h")
+albedo_texture = ExtResource("2_3eckg")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_66tet"]
-albedo_texture = ExtResource("1_d5x1h")
+albedo_texture = ExtResource("2_3eckg")
 
 [sub_resource type="FogMaterial" id="FogMaterial_iacmt"]
 density = 0.1
 emission = Color(1, 1, 1, 1)
 
-[node name="Main Scene" type="Node3D"]
+[node name="Tutorial Nest" type="Node3D"]
+script = ExtResource("1_dycfa")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_2c62f")
@@ -94,18 +96,18 @@ size = Vector3(0.35, 2.02207, 0.35)
 material = SubResource("StandardMaterial3D_nfk4m")
 
 [node name="CSGBox3D10" type="CSGBox3D" parent="CSGCombiner3D"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.86746, 1.00271, -1.21959)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.86746, 0.976286, -1.21959)
 size = Vector3(0.35, 2.09458, 0.35)
 material = SubResource("StandardMaterial3D_66tet")
 
-[node name="Player Camera" parent="." instance=ExtResource("1_0f027")]
+[node name="Player Camera" parent="." instance=ExtResource("3_oj0dl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
 current = true
 
-[node name="Clipboard" parent="." instance=ExtResource("3_gyfs4")]
+[node name="Clipboard" parent="." instance=ExtResource("4_onkgu")]
 transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 1.5644, 2.05196, -1.90616)
 
-[node name="Gun" parent="." instance=ExtResource("3_d5x1h")]
+[node name="Gun" parent="." instance=ExtResource("5_0ccsh")]
 transform = Transform3D(0.979897, -0.0515314, -0.192735, 0, 0.966066, -0.258296, 0.199505, 0.253104, 0.946645, -1.02432, 2.5079, -1.92664)
 
 [node name="FogVolume" type="FogVolume" parent="."]
@@ -113,5 +115,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.165211, 3.99305, -6.17769)
 size = Vector3(15.1394, 9.88376, 4.02804)
 material = SubResource("FogMaterial_iacmt")
 
-[node name="Sketchfab_Scene" parent="." instance=ExtResource("6_6ev3c")]
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("6_fo5n2")]
 transform = Transform3D(2.5329, 0, -1.60761, 0, 3, 0, 1.60761, 0, 2.5329, -0.23457, 2.12405, -7.55266)

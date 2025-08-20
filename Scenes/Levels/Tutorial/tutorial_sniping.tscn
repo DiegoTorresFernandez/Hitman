@@ -1,18 +1,18 @@
-[gd_scene load_steps=11 format=3 uid="uid://dvs6y00pjc7pp"]
+[gd_scene load_steps=11 format=3 uid="uid://cbmau3wrhwh5n"]
 
-[ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2d_player_camera.tscn" id="1_pcbtd"]
-[ext_resource type="PackedScene" uid="uid://dm3edusjs8g88" path="res://Scenes/crosshair.tscn" id="5_dfw7y"]
-[ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="5_ntmd4"]
-[ext_resource type="Texture2D" uid="uid://b7vmrnj1wsh33" path="res://Images/penthouse.png" id="5_qk4kp"]
-[ext_resource type="PackedScene" uid="uid://b4vne6rfcxsoc" path="res://Scenes/sniping_character.tscn" id="6_ntmd4"]
-[ext_resource type="Texture2D" uid="uid://b8lunnme1fp3l" path="res://Images/skyscra.png" id="7_qk4kp"]
-[ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="9_ntmd4"]
+[ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2d_player_camera.tscn" id="1_hs3j8"]
+[ext_resource type="Texture2D" uid="uid://b7vmrnj1wsh33" path="res://Images/penthouse.png" id="2_6hbmo"]
+[ext_resource type="PackedScene" uid="uid://b4vne6rfcxsoc" path="res://Scenes/sniping_character.tscn" id="3_u8h5l"]
+[ext_resource type="Texture2D" uid="uid://b8lunnme1fp3l" path="res://Images/skyscra.png" id="4_poeg3"]
+[ext_resource type="PackedScene" uid="uid://dm3edusjs8g88" path="res://Scenes/crosshair.tscn" id="5_c4tko"]
+[ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="6_57ssv"]
+[ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="7_t5msw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qk4kp"]
 size = Vector2(1382.22, 1636.44)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_nsw13"]
-shader = ExtResource("5_ntmd4")
+shader = ExtResource("6_57ssv")
 shader_parameter/target_width = 640.0
 shader_parameter/target_height = 360.0
 shader_parameter/colors_per_channel = 8.0
@@ -21,9 +21,9 @@ shader_parameter/colors_per_channel = 8.0
 size = Vector2(1920, 1080)
 center_offset = Vector3(960, 540, 0)
 
-[node name="Sniping Scene" type="Node2D"]
+[node name="Tutorial Sniping" type="Node2D"]
 
-[node name="2dPlayer Camera" parent="." instance=ExtResource("1_pcbtd")]
+[node name="2dPlayer Camera" parent="." instance=ExtResource("1_hs3j8")]
 
 [node name="Action" type="Node2D" parent="."]
 position = Vector2(794, 275)
@@ -32,9 +32,9 @@ scale = Vector2(0.45, 0.45)
 [node name="Background" type="Sprite2D" parent="Action"]
 position = Vector2(-344.445, 218.889)
 scale = Vector2(1.5, 1.5)
-texture = ExtResource("5_qk4kp")
+texture = ExtResource("2_6hbmo")
 
-[node name="NPC" parent="Action" instance=ExtResource("6_ntmd4")]
+[node name="NPC" parent="Action" instance=ExtResource("3_u8h5l")]
 position = Vector2(-1531.11, 922.222)
 scale = Vector2(2.5, 2.5)
 walk_points = Array[Vector4]([Vector4(1400, 700, 5, 0), Vector4(150, 700, 3, 0)])
@@ -57,9 +57,9 @@ shape = SubResource("RectangleShape2D_qk4kp")
 modulate = Color(1, 1, 1, 0.701961)
 position = Vector2(-70.6949, 217.778)
 scale = Vector2(7.72179, 6.82407)
-texture = ExtResource("7_qk4kp")
+texture = ExtResource("4_poeg3")
 
-[node name="Crosshair" parent="." instance=ExtResource("5_dfw7y")]
+[node name="Crosshair" parent="." instance=ExtResource("5_c4tko")]
 position = Vector2(960, 552)
 
 [node name="Shader" type="MeshInstance2D" parent="."]
@@ -67,5 +67,5 @@ material = SubResource("ShaderMaterial_nsw13")
 mesh = SubResource("QuadMesh_q127r")
 
 [node name="Gunshot" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("9_ntmd4")
+stream = ExtResource("7_t5msw")
 volume_db = -25.0

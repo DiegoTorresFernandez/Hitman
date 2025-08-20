@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://77p24bd643lh"
+path="res://.godot/imported/Mansion.dialogue-1e0784bcbf0421832318a6e91184eb4c.tres"
+
+[deps]
+
+source_file="res://Dialogue/Mansion.dialogue"
+dest_files=["res://.godot/imported/Mansion.dialogue-1e0784bcbf0421832318a6e91184eb4c.tres"]
+
+[params]
+
+defaults=true
