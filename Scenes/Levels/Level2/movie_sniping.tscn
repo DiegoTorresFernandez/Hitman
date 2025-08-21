@@ -1,0 +1,136 @@
+[gd_scene load_steps=16 format=3 uid="uid://cebtdi0pl5ohq"]
+
+[ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2D/2d_player_camera.tscn" id="1_a7o86"]
+[ext_resource type="PackedScene" uid="uid://dm3edusjs8g88" path="res://Scenes/2D/crosshair.tscn" id="2_cjqhj"]
+[ext_resource type="Texture2D" uid="uid://dwtqb02tpbn7q" path="res://Images/movieinterior.png" id="2_djdk8"]
+[ext_resource type="Script" uid="uid://6vax5e01ogyo" path="res://Scripts/npc.gd" id="3_8a4dw"]
+[ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="3_djdk8"]
+[ext_resource type="Texture2D" uid="uid://btbqrp0u4pfy0" path="res://Images/movieexterior.png" id="3_obk1a"]
+[ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="4_obk1a"]
+[ext_resource type="PackedScene" uid="uid://bcujmo43eb3yw" path="res://3D Models/Characters/character_movie.glb" id="4_yrd7h"]
+[ext_resource type="PackedScene" uid="uid://djgldckpp5n26" path="res://Scenes/2D/sniping_character.tscn" id="6_yrd7h"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_bqtyx"]
+sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+
+[sub_resource type="Sky" id="Sky_jn05w"]
+sky_material = SubResource("ProceduralSkyMaterial_bqtyx")
+
+[sub_resource type="Environment" id="Environment_l22eg"]
+background_mode = 2
+sky = SubResource("Sky_jn05w")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bqtyx"]
+radius = 36.0
+height = 324.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8a4dw"]
+shader = ExtResource("3_djdk8")
+shader_parameter/target_width = 640.0
+shader_parameter/target_height = 360.0
+shader_parameter/colors_per_channel = 8.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_yrd7h"]
+size = Vector2(1920, 1080)
+center_offset = Vector3(960, 540, 0)
+
+[node name="Movie Sniping" type="Node2D"]
+
+[node name="2dPlayer Camera" parent="." instance=ExtResource("1_a7o86")]
+
+[node name="Action" type="Node2D" parent="."]
+
+[node name="Movieinterior" type="Sprite2D" parent="Action"]
+position = Vector2(960, 540)
+texture = ExtResource("2_djdk8")
+
+[node name="Cameraman" parent="Action" instance=ExtResource("6_yrd7h")]
+position = Vector2(402, 617)
+scale = Vector2(0.4, 0.4)
+walk_points = Array[Vector4]([Vector4(410, 620, 5, 165), Vector4(890, 620, 4, 195)])
+walk_speed = 144.0
+
+[node name="Actor" parent="Action" instance=ExtResource("6_yrd7h")]
+position = Vector2(657, 601)
+scale = Vector2(0.3, 0.3)
+walk_points = Array[Vector4]([Vector4(460, 600, 3, 0), Vector4(650, 600, 2.5, 0)])
+
+[node name="Green walker" parent="Action" instance=ExtResource("6_yrd7h")]
+position = Vector2(558, 650)
+scale = Vector2(0.5, 0.5)
+walk_points = Array[Vector4]([Vector4(230, 650, 1.2, 0), Vector4(730, 650, 5, 90), Vector4(480, 650, 2.7, 180)])
+walk_speed = 200.0
+
+[node name="Target" type="CharacterBody2D" parent="Action"]
+position = Vector2(152, 813)
+scale = Vector2(0.5, 0.5)
+script = ExtResource("3_8a4dw")
+walk_points = Array[Vector4]([Vector4(80, 640, 6, 0), Vector4(500, 640, 1, 180), Vector4(740, 640, 0.66, 200), Vector4(80, 640, 0, 0), Vector4(80, 800, 0, 0), Vector4(970, 800, 0, 0), Vector4(1080, 640, 0, 0), Vector4(1520, 640, 2.1, 0), Vector4(1700, 640, 0, 0), Vector4(1700, 800, 0, 0), Vector4(80, 800, 0, 0)])
+walk_speed = 190.0
+is_target = true
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="Action/Target"]
+offset_left = -251.0
+offset_top = -418.0
+offset_right = 261.0
+offset_bottom = 94.0
+
+[node name="SubViewport" type="SubViewport" parent="Action/Target/SubViewportContainer"]
+own_world_3d = true
+transparent_bg = true
+handle_input_locally = false
+render_target_update_mode = 4
+
+[node name="character_movie" parent="Action/Target/SubViewportContainer/SubViewport" instance=ExtResource("4_yrd7h")]
+transform = Transform3D(-4.37114e-09, 0, 0.1, 0, 0.1, 0, -0.1, 0, -4.37114e-09, 0, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Action/Target/SubViewportContainer/SubViewport"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0.511772, -0.507669)
+projection = 1
+size = 1.60127
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Action/Target/SubViewportContainer/SubViewport"]
+environment = SubResource("Environment_l22eg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/Target"]
+position = Vector2(0, -160)
+shape = SubResource("CapsuleShape2D_bqtyx")
+
+[node name="Green standing" parent="Action" instance=ExtResource("6_yrd7h")]
+position = Vector2(827, 652)
+scale = Vector2(0.5, 0.5)
+walk_points = Array[Vector4]([Vector4(890, 640, 1.3, 190), Vector4(630, 640, 2.5, 180), Vector4(790, 640, 2, 270)])
+walk_speed = 166.0
+
+[node name="Makeup" parent="Action" instance=ExtResource("6_yrd7h")]
+position = Vector2(1570, 636)
+scale = Vector2(0.5, 0.5)
+walk_points = Array[Vector4]([Vector4(1880, 635, 3.2, 0), Vector4(1570, 635, 2.3, 270)])
+walk_speed = 270.0
+
+[node name="Makeup2" parent="Action" instance=ExtResource("6_yrd7h")]
+position = Vector2(1474, 641)
+scale = Vector2(0.5, 0.5)
+walk_points = Array[Vector4]([Vector4(970, 785, 1.4, 0), Vector4(1100, 650, 0, 0), Vector4(1475, 650, 3, 90), Vector4(1100, 650, 0, 0)])
+walk_speed = 225.0
+
+[node name="Movieexterior" type="Sprite2D" parent="Action"]
+position = Vector2(960, 540)
+texture = ExtResource("3_obk1a")
+
+[node name="Crosshair" parent="." instance=ExtResource("2_cjqhj")]
+position = Vector2(960, 552)
+
+[node name="Shader" type="MeshInstance2D" parent="."]
+material = SubResource("ShaderMaterial_8a4dw")
+mesh = SubResource("QuadMesh_yrd7h")
+
+[node name="Gunshot" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_obk1a")
+volume_db = -25.0
+
+[node name="Reference" type="Node2D" parent="."]
+position = Vector2(487, 724)

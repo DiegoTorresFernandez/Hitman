@@ -26,6 +26,8 @@ var model_rotation_left = deg_to_rad(-90)
 func _ready() -> void:
 	if is_target:
 		self.name = "TARGET"
+	else:
+		self.name = "NPC"
 	GlobalSignal.connect("kill", die)
 	if walk_points.size() > 0:
 		var start = walk_points[0]
@@ -57,7 +59,7 @@ func _process(delta: float) -> void:
 			global_position = target_pos
 			is_pausing = target.z > 0.0
 			pause_timer = target.z
-			model.rotation.y = target.w
+			model.rotation_degrees.y = target.w
 			current_point = (current_point + 1) % walk_points.size()
 		else:
 			global_position += direction * distance
@@ -67,7 +69,6 @@ func _process(delta: float) -> void:
 	model.get_node("AnimationPlayer").play("Walk")
 
 func die(target: CharacterBody2D):
-	print("Comparing ", self, " to ", target)
 	if target == self and not is_dead:
 		is_dead = true
 		model.rotation.y = 0

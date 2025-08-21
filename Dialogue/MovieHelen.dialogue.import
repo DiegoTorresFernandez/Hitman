@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bpayynvy8nqln"
+path="res://.godot/imported/MovieHelen.dialogue-284c6668a405aba8389d1f4e3dc4fa1c.tres"
+
+[deps]
+
+source_file="res://Dialogue/MovieHelen.dialogue"
+dest_files=["res://.godot/imported/MovieHelen.dialogue-284c6668a405aba8389d1f4e3dc4fa1c.tres"]
+
+[params]
+
+defaults=true
