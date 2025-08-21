@@ -1,7 +1,7 @@
-[gd_scene load_steps=7 format=3 uid="uid://b4vne6rfcxsoc"]
+[gd_scene load_steps=7 format=3 uid="uid://djgldckpp5n26"]
 
-[ext_resource type="PackedScene" uid="uid://hgkfwvoltler" path="res://3D Models/Characters/character_male.glb" id="1_4gkpa"]
-[ext_resource type="Script" uid="uid://6vax5e01ogyo" path="res://Scripts/npc.gd" id="1_bqtyx"]
+[ext_resource type="Script" uid="uid://6vax5e01ogyo" path="res://Scripts/npc.gd" id="1_7q5pl"]
+[ext_resource type="PackedScene" uid="uid://hgkfwvoltler" path="res://3D Models/Characters/character_male.glb" id="2_irgby"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_bqtyx"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
@@ -21,8 +21,7 @@ radius = 36.0
 height = 324.0
 
 [node name="NPC" type="CharacterBody2D"]
-script = ExtResource("1_bqtyx")
-walk_points = Array[Vector2]([Vector2(0, 950), Vector2(1920, 950)])
+script = ExtResource("1_7q5pl")
 walk_speed = 250.0
 
 [node name="SubViewportContainer" type="SubViewportContainer" parent="."]
@@ -36,7 +35,7 @@ transparent_bg = true
 handle_input_locally = false
 render_target_update_mode = 4
 
-[node name="character_male" parent="SubViewportContainer/SubViewport" instance=ExtResource("1_4gkpa")]
+[node name="character_male" parent="SubViewportContainer/SubViewport" instance=ExtResource("2_irgby")]
 transform = Transform3D(-4.37114e-09, 0, 0.1, 0, 0.1, 0, -0.1, 0, -4.37114e-09, 0, 0, 0)
 
 [node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport"]

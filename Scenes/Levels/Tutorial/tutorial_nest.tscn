@@ -1,11 +1,11 @@
 [gd_scene load_steps=16 format=3 uid="uid://or8dnci1hwts"]
 
 [ext_resource type="Texture2D" uid="uid://do01ufge0cjhd" path="res://Images/bricks.jpg" id="1_1b8qt"]
-[ext_resource type="Script" uid="uid://bt6h2y1fyf5go" path="res://Scenes/Levels/Tutorial/tutorial_nest.gd" id="1_dycfa"]
+[ext_resource type="Script" uid="uid://3048eb4eqv0u" path="res://Scripts/nest_level.gd" id="1_dycfa"]
 [ext_resource type="Texture2D" uid="uid://bete8xsbssvb7" path="res://Images/wood.jpg" id="2_3eckg"]
-[ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/player_camera.tscn" id="3_oj0dl"]
-[ext_resource type="PackedScene" uid="uid://cdp7soi1fuv0l" path="res://Scenes/clipboard.tscn" id="4_onkgu"]
-[ext_resource type="PackedScene" uid="uid://c75mubefos3m7" path="res://Scenes/gun.tscn" id="5_0ccsh"]
+[ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/3D/player_camera.tscn" id="3_oj0dl"]
+[ext_resource type="PackedScene" uid="uid://cdp7soi1fuv0l" path="res://Scenes/3D/clipboard.tscn" id="4_onkgu"]
+[ext_resource type="PackedScene" uid="uid://c75mubefos3m7" path="res://Scenes/3D/gun.tscn" id="5_0ccsh"]
 [ext_resource type="PackedScene" uid="uid://topti5nsvynu" path="res://3D Models/Buildings/low-poly_city_buildings.glb" id="6_fo5n2"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_o3jxj"]
@@ -41,6 +41,8 @@ emission = Color(1, 1, 1, 1)
 
 [node name="Tutorial Nest" type="Node3D"]
 script = ExtResource("1_dycfa")
+levelname = "Tutorial"
+next_scene = "res://Scenes/Levels/Tutorial/tutorial_sniping.tscn"
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_2c62f")

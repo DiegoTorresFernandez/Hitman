@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qyxgvtvcb82y"
-path="res://.godot/imported/skyscraperoutside.png-23119d460f772f3532f41f996df70e61.ctex"
+uid="uid://b7vmrnj1wsh33"
+path="res://.godot/imported/skyscraperinterior.png-d7c8aeb14f85d2e9b8068148e514fd5c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Images/skyscraperoutside.png"
-dest_files=["res://.godot/imported/skyscraperoutside.png-23119d460f772f3532f41f996df70e61.ctex"]
+source_file="res://Images/skyscraperinterior.png"
+dest_files=["res://.godot/imported/skyscraperinterior.png-d7c8aeb14f85d2e9b8068148e514fd5c.ctex"]
 
 [params]
 

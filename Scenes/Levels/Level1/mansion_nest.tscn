@@ -1,11 +1,11 @@
 [gd_scene load_steps=16 format=3 uid="uid://cnf4vab81sj71"]
 
-[ext_resource type="Script" uid="uid://bvvj1gqunntb6" path="res://Scenes/Levels/Level1/mansion_nest.gd" id="1_drtc1"]
+[ext_resource type="Script" uid="uid://3048eb4eqv0u" path="res://Scripts/nest_level.gd" id="1_31olb"]
 [ext_resource type="Texture2D" uid="uid://cwrawvul4ca6n" path="res://Images/forestwall.jpg" id="2_7glb1"]
 [ext_resource type="Texture2D" uid="uid://dlvsw6nrpavpn" path="res://Images/nightsky.jpeg" id="2_31olb"]
-[ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/player_camera.tscn" id="3_y4suo"]
-[ext_resource type="PackedScene" uid="uid://cdp7soi1fuv0l" path="res://Scenes/clipboard.tscn" id="4_dnl6j"]
-[ext_resource type="PackedScene" uid="uid://c75mubefos3m7" path="res://Scenes/gun.tscn" id="5_7glb1"]
+[ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/3D/player_camera.tscn" id="3_y4suo"]
+[ext_resource type="PackedScene" uid="uid://cdp7soi1fuv0l" path="res://Scenes/3D/clipboard.tscn" id="4_dnl6j"]
+[ext_resource type="PackedScene" uid="uid://c75mubefos3m7" path="res://Scenes/3D/gun.tscn" id="5_7glb1"]
 [ext_resource type="PackedScene" uid="uid://dvibtowsus6wp" path="res://3D Models/Mansion/mansion_2.glb" id="7_drtc1"]
 [ext_resource type="PackedScene" uid="uid://bo2kcxbso1qbv" path="res://3D Models/Mansion/camping_lantern.glb" id="8_dnl6j"]
 [ext_resource type="PackedScene" uid="uid://b3tfesf8eb3ve" path="res://3D Models/Mansion/free_-_landscape.glb" id="8_y4suo"]
@@ -36,7 +36,9 @@ albedo_texture = ExtResource("2_7glb1")
 uv1_triplanar = true
 
 [node name="Mansion Nest" type="Node3D"]
-script = ExtResource("1_drtc1")
+script = ExtResource("1_31olb")
+levelname = "Mansion"
+next_scene = "res://Scenes/Levels/Level1/mansion_sniping.tscn"
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_dnl6j")
@@ -45,6 +47,10 @@ environment = SubResource("Environment_dnl6j")
 transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 0, 0)
 light_energy = 0.1
 shadow_enabled = true
+
+[node name="Player Camera" parent="." instance=ExtResource("3_y4suo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.0881, 0)
+current = true
 
 [node name="Nest" type="Node3D" parent="."]
 
@@ -65,10 +71,6 @@ material = SubResource("StandardMaterial3D_ajaq2")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.48044, 3.82835, -0.434505)
 size = Vector3(0.228928, 4.18846, 8.87724)
 material = SubResource("StandardMaterial3D_ajaq2")
-
-[node name="Player Camera" parent="Nest" instance=ExtResource("3_y4suo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.0881, 0)
-current = true
 
 [node name="Clipboard" parent="Nest" instance=ExtResource("4_dnl6j")]
 transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 1.5644, 2.14006, -1.90616)

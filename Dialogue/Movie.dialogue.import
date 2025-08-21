@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ytegctr6dl8x"
+path="res://.godot/imported/Movie.dialogue-629c9d96c1f6070dd0b76a84cd0f99f0.tres"
+
+[deps]
+
+source_file="res://Dialogue/Movie.dialogue"
+dest_files=["res://.godot/imported/Movie.dialogue-629c9d96c1f6070dd0b76a84cd0f99f0.tres"]
+
+[params]
+
+defaults=true

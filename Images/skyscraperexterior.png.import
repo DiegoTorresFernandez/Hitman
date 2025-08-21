@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d0sm10xmm5x3b"
-path="res://.godot/imported/scope (1).png-b138b3040b8b56fac088931fa0201a98.ctex"
+uid="uid://b8lunnme1fp3l"
+path="res://.godot/imported/skyscraperexterior.png-7d91bf71c263c81fc5fbb553dfaa7d66.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Images/scope (1).png"
-dest_files=["res://.godot/imported/scope (1).png-b138b3040b8b56fac088931fa0201a98.ctex"]
+source_file="res://Images/skyscraperexterior.png"
+dest_files=["res://.godot/imported/skyscraperexterior.png-7d91bf71c263c81fc5fbb553dfaa7d66.ctex"]
 
 [params]
 

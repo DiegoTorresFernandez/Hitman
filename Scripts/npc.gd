@@ -1,6 +1,13 @@
 extends CharacterBody2D
 
-@onready var model = $SubViewportContainer/SubViewport/character_male
+@onready var model := find_character_model()
+
+func find_character_model() -> Node:
+	var subviewport := $SubViewportContainer/SubViewport
+	for child in subviewport.get_children():
+		if child.name.begins_with("character_"):
+			return child
+	return null
 
 @export var walk_points: Array[Vector4] = []  # X, Y = position; Z = pause time; W = rotation
 @export var walk_speed: float = 100.0

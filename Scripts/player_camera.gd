@@ -42,7 +42,7 @@ func _input(event):
 			if selection.name == "PICTURE":
 				GlobalSignal.emit_signal("toggle_clip")
 			elif selection.name == "GUN" and finished_dialogue:
-				var next_scene = $"../..".next_scene
+				var next_scene = $"..".next_scene
 				GlobalSignal.emit_signal("change_scene", next_scene)
 
 func get_selection(mouse_pos: Vector2):

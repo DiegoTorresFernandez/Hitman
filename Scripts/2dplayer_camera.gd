@@ -76,6 +76,11 @@ func fire():
 	await wait(1)
 	$CanvasLayer.show()
 	$"CanvasLayer/Final Text".text = result
+	await wait(3)
+	if result != "Target Eliminated.":
+		get_tree().reload_current_scene()
+	else:
+		GlobalSignal.emit_signal("change_scene", $"..".next_scene)
 
 func wait(seconds: float) -> void:
 	await get_tree().create_timer(seconds).timeout

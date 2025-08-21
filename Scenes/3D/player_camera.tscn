@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dj3gh2de5tx6a" path="res://Scripts/player_camera.gd" id="1_agiyq"]
 [ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="2_1l5io"]
-[ext_resource type="PackedScene" uid="uid://4wecf55hcimb" path="res://Scenes/load_fade.tscn" id="3_273u0"]
+[ext_resource type="PackedScene" uid="uid://4wecf55hcimb" path="res://Scenes/2D/load_fade.tscn" id="3_273u0"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_273u0"]
 shader = ExtResource("2_1l5io")

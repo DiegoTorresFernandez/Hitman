@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=3 uid="uid://bakqgjs0f4jq7"]
 
 [ext_resource type="Script" uid="uid://cipj2f6oxa7hf" path="res://Scripts/2dplayer_camera.gd" id="1_pd4dg"]
-[ext_resource type="PackedScene" uid="uid://4wecf55hcimb" path="res://Scenes/load_fade.tscn" id="2_g1qb2"]
+[ext_resource type="PackedScene" uid="uid://4wecf55hcimb" path="res://Scenes/2D/load_fade.tscn" id="2_g1qb2"]
 [ext_resource type="FontFile" uid="uid://c4tewwkjo5g8b" path="res://Fonts/Xabisom-4n2v9.otf" id="3_0pd0w"]
 [ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="4_x4cq3"]
 
@@ -23,6 +23,11 @@ script = ExtResource("1_pd4dg")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 visible = false
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0, 0, 0, 1)
 
 [node name="Final Text" type="RichTextLabel" parent="CanvasLayer"]
 anchors_preset = 8

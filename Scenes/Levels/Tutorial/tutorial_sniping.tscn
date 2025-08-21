@@ -1,10 +1,11 @@
-[gd_scene load_steps=12 format=3 uid="uid://cbmau3wrhwh5n"]
+[gd_scene load_steps=13 format=3 uid="uid://cbmau3wrhwh5n"]
 
-[ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2d_player_camera.tscn" id="1_hs3j8"]
-[ext_resource type="Texture2D" uid="uid://b7vmrnj1wsh33" path="res://Images/penthouse.png" id="2_6hbmo"]
-[ext_resource type="PackedScene" uid="uid://b4vne6rfcxsoc" path="res://Scenes/sniping_character.tscn" id="3_u8h5l"]
-[ext_resource type="Texture2D" uid="uid://b8lunnme1fp3l" path="res://Images/skyscra.png" id="4_poeg3"]
-[ext_resource type="PackedScene" uid="uid://dm3edusjs8g88" path="res://Scenes/crosshair.tscn" id="5_c4tko"]
+[ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2D/2d_player_camera.tscn" id="1_hs3j8"]
+[ext_resource type="Script" uid="uid://2ksydisxkqgn" path="res://Scripts/sniping_level.gd" id="1_u8h5l"]
+[ext_resource type="Texture2D" uid="uid://b7vmrnj1wsh33" path="res://Images/skyscraperinterior.png" id="2_6hbmo"]
+[ext_resource type="Texture2D" uid="uid://b8lunnme1fp3l" path="res://Images/skyscraperexterior.png" id="4_poeg3"]
+[ext_resource type="PackedScene" uid="uid://dm3edusjs8g88" path="res://Scenes/2D/crosshair.tscn" id="5_c4tko"]
+[ext_resource type="PackedScene" uid="uid://djgldckpp5n26" path="res://Scenes/2D/sniping_character.tscn" id="5_poeg3"]
 [ext_resource type="Texture2D" uid="uid://c8gl5uyce8ml6" path="res://Images/focustext.png" id="6_6hbmo"]
 [ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="6_57ssv"]
 [ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="7_t5msw"]
@@ -23,6 +24,9 @@ size = Vector2(1920, 1080)
 center_offset = Vector3(960, 540, 0)
 
 [node name="Tutorial Sniping" type="Node2D"]
+script = ExtResource("1_u8h5l")
+next_scene = "res://Scenes/Levels/Level1/mansion_nest.tscn"
+current_scene = "res://Scenes/Levels/Tutorial/tutorial_sniping.tscn"
 
 [node name="2dPlayer Camera" parent="." instance=ExtResource("1_hs3j8")]
 
@@ -35,11 +39,11 @@ position = Vector2(-344.445, 218.889)
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("2_6hbmo")
 
-[node name="NPC" parent="Action" instance=ExtResource("3_u8h5l")]
-position = Vector2(-1531.11, 922.222)
-scale = Vector2(2.5, 2.5)
+[node name="NPC" parent="Action" instance=ExtResource("5_poeg3")]
+position = Vector2(-1566.67, 902.222)
+scale = Vector2(2, 2)
 walk_points = Array[Vector4]([Vector4(1400, 700, 5, 0), Vector4(150, 700, 3, 0)])
-walk_speed = 175.0
+is_target = true
 
 [node name="ColorRect" type="ColorRect" parent="Action"]
 offset_left = 1111.0

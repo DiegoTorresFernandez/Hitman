@@ -4,7 +4,7 @@
 
 [sub_resource type="Animation" id="Animation_imrpu"]
 resource_name = "Fade In"
-length = 0.5
+length = 3.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -20,7 +20,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_d4qrk"]
 resource_name = "Fade Out"
-length = 0.5
+length = 3.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
