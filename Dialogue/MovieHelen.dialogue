@@ -4,7 +4,7 @@
 	???: Nice to meet you.
 	???: What movie are you working on?
 	- Top secret.
-		???: Wow...
+		???: [wave amp=25 freq=5]Wow...[/wave]
 		???: Must be hard huh?
 		???: I would've spilled the beans by now.
 	- ...
@@ -15,10 +15,10 @@
 - Who are you?
 	???: Well. That's a little rude. 
 	???: Normal people greet others back...
-	???: But I guess we're not normal people.
+	???: But I guess we're not [shake rate=20 level=10]normal[/shake] people.
 - ...
 	???: ...
-	???: Really?
+	???: [shake rate=20 level=10]Really?[/shake]
 	???: You're not the super secret agent you think you are.
 	???: I mean, I found you.
 	???: Don't worry though... 
@@ -26,9 +26,9 @@
 	???: I don't need your bounty.
 ???: Dispatch sent me. 
 ???: My name is Helen.
-Helen: I'm here to make sure you don't kick the bucket...
-Helen: Bite the dust...
-Helen: Die...
+Helen: I'm here to make sure you don't [wave amp=25 freq=5]kick the bucket...[/wave]
+Helen: [wave amp=25 freq=5]Bite the dust...[/wave]
+Helen: [wave amp=25 freq=5]Die...[/wave]
 Helen: You get the idea.
 - I dont need a bodyguard.
 	Helen: You have one gun. Why is another one so bad?
@@ -37,18 +37,18 @@ Helen: You get the idea.
 	Helen: A gun.
 	Helen: Unless you've got some other bright idea.
 	- Gun sounds good.
-		Helen: Glad to see you've got a smidge of intellect...
+		Helen: Glad to see you've got a [wave amp=25 freq=5]smidge[/wave] of intellect...
 		Helen: I was starting to think you were only good at pulling triggers.
 	- Martial arts?
 		Helen: Of course!
 		Helen: You get in position...
-		Helen: And I'll pull out my gun.
+		Helen: And I'll pull out my [shake rate=20 level=10]gun[/shake].
 		Helen: Let's see who wins.
 	- ...
 		Helen: I thought so.
 - ...
 	Helen: I'm going to take your silence as an 'okay'.
 Helen: ...
-Helen: Alright!
+Helen: [wave amp=25 freq=5]Alright![/wave]
 Helen: Let's just get this over with.
 => END

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://can03vmjedftp"
+path="res://.godot/imported/Sing.dialogue-e02030f4a910d5befb610e24ebba89e8.tres"
+
+[deps]
+
+source_file="res://Dialogue/Sing.dialogue"
+dest_files=["res://.godot/imported/Sing.dialogue-e02030f4a910d5befb610e24ebba89e8.tres"]
+
+[params]
+
+defaults=true

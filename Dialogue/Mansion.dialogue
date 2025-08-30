@@ -7,8 +7,8 @@ Dispatch: Hey. I'm guessing you saw the news?
 Dispatch: I didnt know he was a... 
 Dispatch: You know what?
 Dispatch: I'm mad too.
-Dispatch: How the [speed=0.2]fuck[speed=1] was I supposed to know this guy was some third-rate politician?
-Dispatch: I'm sorry, but if your name doesnt pop up on a google search, do you really even matter?
+Dispatch: How the [speed=0.2][shake rate=20 level=10]fuck[/shake][speed=1] was I supposed to know this guy was some [shake rate=20 level=10]third-rate[/shake] politician?
+Dispatch: I'm sorry, but if your name doesnt pop up on a google search, [wave amp=25 freq=5]do you really even matter?[/wave]
 Dispatch: No offense to you, of course. 
 - None taken.
 	Dispatch: Thanks.

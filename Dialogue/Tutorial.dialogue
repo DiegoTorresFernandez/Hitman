@@ -3,19 +3,19 @@ Dispatch: Agent.
 - I'm here.
 	Dispatch: Good.
 - ...
-	Dispatch: You're not batman. Fucker.
+	Dispatch: You're not batman. [shake rate=20 level=10]Fucker[/shake].
 	Dispatch: I heard you earlier. Anyways...
 Dispatch: Simple stuff today. Our guy's on his own.
 Dispatch: He's got security outside but they shouldn't be an issue...
-Dispatch: Because we're shooting him. You're supposed to laugh.
+Dispatch: [wave amp=25 freq=5]Because we're shooting him[/wave]. You're supposed to laugh.
 - Just let me do my job.
 	Dispatch: Fine. I'm done with mine.
 - Will they chase me down after?
 	Dispatch: Nah. They'll probably just freak.
 - ...
-	Dispatch: Fuck you. Copy? F[speed=0.25]uuuck You.
+	Dispatch: Fuck you. Copy? [wave amp=25 freq=5]F[speed=0.25]uuuck[/wave] You.
 Dispatch: Oh. One more thing.
 Dispatch: I don't remember giving you the target's picture.
 Dispatch: Check the file. Unless you've already lost it...
-Dispatch: Then I'd recommend shooting [speed=0.5]yourself[speed=1] instead.
+Dispatch: Then I'd recommend shooting [speed=0.5][shake rate=20 level=10]yourself[/shake][speed=1] instead.
 => END

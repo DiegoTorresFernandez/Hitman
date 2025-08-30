@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://8fle67y2qmnq"
+path="res://.godot/imported/SingHelen.dialogue-561df6406bef5aa17df5c295f368bec1.tres"
+
+[deps]
+
+source_file="res://Dialogue/SingHelen.dialogue"
+dest_files=["res://.godot/imported/SingHelen.dialogue-561df6406bef5aa17df5c295f368bec1.tres"]
+
+[params]
+
+defaults=true
