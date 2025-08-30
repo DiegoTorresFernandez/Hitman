@@ -53,6 +53,8 @@ center_offset = Vector3(960, 540, 0)
 
 [node name="sing_sniping" type="Node2D"]
 script = ExtResource("1_axkxl")
+next_scene = "res://Scenes/Levels/Level4/politician_nest.tscn"
+current_scene = "res://Scenes/Levels/Level3/sing_sniping.tscn"
 
 [node name="2dPlayer Camera" parent="." instance=ExtResource("2_s3yul")]
 
@@ -66,7 +68,7 @@ texture = ExtResource("3_s3yul")
 position = Vector2(722, 730)
 scale = Vector2(0.25, 0.25)
 script = ExtResource("3_87rrj")
-walk_points = Array[Vector4]([Vector4(975, 460, 2, 0), Vector4(900, 540, 0, 0), Vector4(785, 560, 0.5, 270), Vector4(930, 600, 0.5, 90), Vector4(815, 620, 0, 0), Vector4(720, 730, 1.2, 340)])
+walk_points = Array[Vector4]([Vector4(975, 460, 0.2, 0), Vector4(900, 540, 0, 0), Vector4(785, 560, 0.35, 270), Vector4(930, 600, 0.41, 90), Vector4(815, 620, 0, 0), Vector4(720, 730, 1.2, 340)])
 walk_speed = 190.0
 is_target = true
 
@@ -124,7 +126,7 @@ position = Vector2(927, 779)
 shape = SubResource("RectangleShape2D_bowh6")
 
 [node name="CollisionShape2D7" type="CollisionShape2D" parent="Action/NPC"]
-position = Vector2(779, 384)
+position = Vector2(770, 383)
 shape = SubResource("RectangleShape2D_bowh6")
 
 [node name="Crosshair" parent="." instance=ExtResource("5_pdy56")]

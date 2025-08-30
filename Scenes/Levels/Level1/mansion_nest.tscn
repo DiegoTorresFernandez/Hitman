@@ -20,12 +20,12 @@ sky_cover = ExtResource("2_31olb")
 ground_bottom_color = Color(0, 0, 0, 1)
 ground_horizon_color = Color(0.0520142, 0.0561804, 0.0619893, 1)
 
-[sub_resource type="Sky" id="Sky_y4suo"]
+[sub_resource type="Sky" id="Sky_31olb"]
 sky_material = SubResource("ProceduralSkyMaterial_drtc1")
 
 [sub_resource type="Environment" id="Environment_dnl6j"]
 background_mode = 2
-sky = SubResource("Sky_y4suo")
+sky = SubResource("Sky_31olb")
 tonemap_mode = 2
 glow_enabled = true
 fog_light_energy = 0.2

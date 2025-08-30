@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dfrmm5gpwnv6r"
+path="res://.godot/imported/Politician.dialogue-df2d12337519e2f23a342062a85809de.tres"
+
+[deps]
+
+source_file="res://Dialogue/Politician.dialogue"
+dest_files=["res://.godot/imported/Politician.dialogue-df2d12337519e2f23a342062a85809de.tres"]
+
+[params]
+
+defaults=true

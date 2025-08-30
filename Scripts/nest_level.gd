@@ -16,6 +16,6 @@ func _ready() -> void:
 	await DialogueManager.dialogue_ended
 	GlobalSignal.emit_signal("dialogue_done")
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if has_node("character_helen"):
 		$character_helen.get_node("AnimationPlayer").play(helen_animation)

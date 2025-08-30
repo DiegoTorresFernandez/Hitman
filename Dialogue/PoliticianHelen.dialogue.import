@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dopcpqwgfql5h"
+path="res://.godot/imported/PoliticianHelen.dialogue-69e2c2fbe0a0377c5ab40e4f5c60a81c.tres"
+
+[deps]
+
+source_file="res://Dialogue/PoliticianHelen.dialogue"
+dest_files=["res://.godot/imported/PoliticianHelen.dialogue-69e2c2fbe0a0377c5ab40e4f5c60a81c.tres"]
+
+[params]
+
+defaults=true

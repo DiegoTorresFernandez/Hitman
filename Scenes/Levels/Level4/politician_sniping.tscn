@@ -1,0 +1,136 @@
+[gd_scene load_steps=18 format=3 uid="uid://e73ki7fhq8l6"]
+
+[ext_resource type="Script" uid="uid://2ksydisxkqgn" path="res://Scripts/sniping_level.gd" id="1_0pdat"]
+[ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2D/2d_player_camera.tscn" id="1_ysecq"]
+[ext_resource type="Texture2D" uid="uid://0iwbe77egtm8" path="res://Images/politicint.png" id="2_0pdat"]
+[ext_resource type="Script" uid="uid://6vax5e01ogyo" path="res://Scripts/npc.gd" id="3_3a3s3"]
+[ext_resource type="PackedScene" uid="uid://bcujmo43eb3yw" path="res://3D Models/Characters/character_movie.glb" id="4_u4q8n"]
+[ext_resource type="Texture2D" uid="uid://br4rugxyc20lf" path="res://Images/politicext.png" id="5_fl1bk"]
+[ext_resource type="PackedScene" uid="uid://dm3edusjs8g88" path="res://Scenes/2D/crosshair.tscn" id="6_kcgta"]
+[ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="7_w7lbd"]
+[ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="8_3engr"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_txy4d"]
+sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+
+[sub_resource type="Sky" id="Sky_e680l"]
+sky_material = SubResource("ProceduralSkyMaterial_txy4d")
+
+[sub_resource type="Environment" id="Environment_cukk6"]
+background_mode = 2
+sky = SubResource("Sky_e680l")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ct5yh"]
+radius = 36.0
+height = 324.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dlrmj"]
+size = Vector2(2012, 452.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pg6lc"]
+size = Vector2(935.5, 1155)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_d6awi"]
+shader = ExtResource("7_w7lbd")
+shader_parameter/target_width = 640.0
+shader_parameter/target_height = 360.0
+shader_parameter/colors_per_channel = 8.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_42e5m"]
+size = Vector2(1920, 1080)
+center_offset = Vector3(960, 540, 0)
+
+[node name="politician_sniping" type="Node2D"]
+script = ExtResource("1_0pdat")
+current_scene = "res://Scenes/Levels/Level4/politician_sniping.tscn"
+
+[node name="2dPlayer Camera" parent="." instance=ExtResource("1_ysecq")]
+
+[node name="Action" type="Node2D" parent="."]
+
+[node name="Movieinterior" type="Sprite2D" parent="Action"]
+position = Vector2(960, 540)
+texture = ExtResource("2_0pdat")
+
+[node name="Target" type="CharacterBody2D" parent="Action"]
+position = Vector2(902, 706)
+scale = Vector2(0.5, 0.5)
+script = ExtResource("3_3a3s3")
+walk_points = Array[Vector4]([Vector4(685, 760, 6, 0), Vector4(1000, 700, 0.75, 340), Vector4(900, 700, 0, 0), Vector4(875, 800, 0.5, 270)])
+walk_speed = 190.0
+is_target = true
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="Action/Target"]
+offset_left = -251.0
+offset_top = -418.0
+offset_right = 261.0
+offset_bottom = 94.0
+
+[node name="SubViewport" type="SubViewport" parent="Action/Target/SubViewportContainer"]
+own_world_3d = true
+transparent_bg = true
+handle_input_locally = false
+render_target_update_mode = 4
+
+[node name="character_movie" parent="Action/Target/SubViewportContainer/SubViewport" instance=ExtResource("4_u4q8n")]
+transform = Transform3D(-4.37114e-09, 0, 0.1, 0, 0.1, 0, -0.1, 0, -4.37114e-09, 0, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Action/Target/SubViewportContainer/SubViewport"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0.511772, -0.507669)
+projection = 1
+size = 1.60127
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Action/Target/SubViewportContainer/SubViewport"]
+environment = SubResource("Environment_cukk6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/Target"]
+position = Vector2(0, -160)
+shape = SubResource("CapsuleShape2D_ct5yh")
+
+[node name="Movieexterior" type="Sprite2D" parent="Action"]
+position = Vector2(960, 540)
+texture = ExtResource("5_fl1bk")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Action"]
+position = Vector2(26, -25)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/StaticBody2D"]
+position = Vector2(956, 196)
+shape = SubResource("RectangleShape2D_dlrmj")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="Action"]
+position = Vector2(0, 720)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/StaticBody2D2"]
+position = Vector2(956, 223.5)
+shape = SubResource("RectangleShape2D_dlrmj")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="Action"]
+position = Vector2(-31, 158)
+rotation = -0.0831516
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/StaticBody2D3"]
+position = Vector2(329.25, 461)
+shape = SubResource("RectangleShape2D_pg6lc")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="Action"]
+position = Vector2(1453, 119)
+rotation = -0.0831516
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Action/StaticBody2D4"]
+position = Vector2(64, 461)
+shape = SubResource("RectangleShape2D_pg6lc")
+
+[node name="Crosshair" parent="." instance=ExtResource("6_kcgta")]
+position = Vector2(960, 552)
+
+[node name="Shader" type="MeshInstance2D" parent="."]
+material = SubResource("ShaderMaterial_d6awi")
+mesh = SubResource("QuadMesh_42e5m")
+
+[node name="Gunshot" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_3engr")
+volume_db = -25.0

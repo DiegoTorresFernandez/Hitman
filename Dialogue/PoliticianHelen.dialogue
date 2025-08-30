@@ -1,0 +1,36 @@
+~ start
+Helen: I'm sorry. I know you two were close.
+- What?
+- ...
+Helen: Dispatch is dead. 
+Helen: His real name was Rohan. If that's any consolation.
+- Who?
+	Helen: The police. They found him, and they say things [shake rate=20 level=10]'escalated'[/shake].
+- Why?
+	Helen: Police. Tapped his contacts and got him.
+	Helen: Things must've [shake rate=20 level=10]'escalated'[/shake] like they always do...
+- When?
+	Helen: About a week ago. At the concert.
+- ...
+	Helen: ...
+Helen: Are you still good for this job?
+- Yes.
+	Helen: Good.
+- No.
+	Helen: I'm sorry...
+	Helen: But that wasn't a chance for you to get out of this.
+	- Okay.
+	- Who the hell do you think you are?
+		Helen: I'm me. Right here. Right now.
+		Helen: Just listen to me.
+		Helen: Be good...
+	- ...
+		Helen: Okay.
+- ...
+	Helen: Okay.
+Helen: Guy's a suit. Literally.
+Helen: Never takes it off.
+Helen: It's a dirty job today.
+Helen: Close range, and we're leaving in this van.
+Helen: [wave amp=25 freq=5]Incognito...[/wave]
+=> END

@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://cpvxnek1426i8"
+path.s3tc="res://.godot/imported/dark_alley_14.png-661c28373a37ea4d907f2ef88e19b1ae.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "6b638d3330414b4889ea051fd0136392"
+}
+
+[deps]
+
+source_file="res://3D Models/Alley/dark_alley_14.png"
+dest_files=["res://.godot/imported/dark_alley_14.png-661c28373a37ea4d907f2ef88e19b1ae.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0
