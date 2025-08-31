@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://doqs1gk8ivc4r"
+path="res://.godot/imported/FinaleHelen.dialogue-8dfb41ccd4f229f817110370df494eef.tres"
+
+[deps]
+
+source_file="res://Dialogue/FinaleHelen.dialogue"
+dest_files=["res://.godot/imported/FinaleHelen.dialogue-8dfb41ccd4f229f817110370df494eef.tres"]
+
+[params]
+
+defaults=true

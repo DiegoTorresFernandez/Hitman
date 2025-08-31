@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dywr47s6vgne8"
+path="res://.godot/imported/Finale.dialogue-513a07d720d810236cf798b24c4992da.tres"
+
+[deps]
+
+source_file="res://Dialogue/Finale.dialogue"
+dest_files=["res://.godot/imported/Finale.dialogue-513a07d720d810236cf798b24c4992da.tres"]
+
+[params]
+
+defaults=true

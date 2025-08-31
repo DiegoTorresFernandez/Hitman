@@ -1,0 +1,36 @@
+~ start
+Helen: I saw you...
+Helen: You know.
+- It's just muscle memory.
+	Helen: Old habits die hard. 
+	Helen: We've all lost our fair share.
+- Maybe he'll be there.
+	Helen: I understand.
+- ...
+Helen: ...
+Helen: The sounds you hear are coming from outside.
+Helen: It's a [shake rate=20 level=10]rally[/shake].
+Helen: This is our final mission.
+- I'm ready.
+	Helen: There's no escaping this... 
+	Helen: Our spot will be compromised the second we shoot.
+- Are you serious?
+	Helen: Dead serious.
+- ...
+	Helen: Get ready to meet your maker.
+Helen: [shake rate=20 level=10]We're killing the dictator.[/shake]
+- Okay.
+	Helen: Good boy.
+- And if I say no?
+	Helen: Is that sympathy? Coming from the contract killer?
+	Helen: You've killed men who barely even deserved it just because you wanted a paycheck.
+	Helen: And why? Why did you need the paycheck? From what I can tell, you don't live lavishly.
+	Helen: I know why. You enjoy killing. [wait=1][shake rate=20 level=10]Just like me[/shake].
+	Helen: ...
+	Helen: And to finally answer your question...
+	Helen: I'd kill you. And then I'd take a shot at him anyways.
+- ...
+	Helen: I'll give you a moment to process that.
+Helen: ...
+Helen: Make peace with everything as you pull the trigger. It'll help your aim.
+=> END
