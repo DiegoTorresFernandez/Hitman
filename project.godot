@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Hitman"
-run/main_scene="uid://or8dnci1hwts"
+run/main_scene="uid://qshax4xmbrau"
 config/features=PackedStringArray("4.4", "Forward Plus")
 
 [autoload]

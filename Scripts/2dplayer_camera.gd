@@ -65,6 +65,7 @@ func _input(event: InputEvent) -> void:
 func fire():
 	var result = "Target Missed."
 	$"../Gunshot".play()
+	$"../Music".stop()
 	
 	var hits = $"../Crosshair/Hitbox".get_overlapping_bodies()
 	for object in hits:

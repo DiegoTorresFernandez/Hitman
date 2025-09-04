@@ -1,4 +1,4 @@
-[gd_scene load_steps=35 format=4 uid="uid://ca4ekodwiurbk"]
+[gd_scene load_steps=42 format=4 uid="uid://ca4ekodwiurbk"]
 
 [ext_resource type="Script" uid="uid://3048eb4eqv0u" path="res://Scripts/nest_level.gd" id="1_brihh"]
 [ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/3D/player_camera.tscn" id="2_3vrpt"]
@@ -7,6 +7,11 @@
 [ext_resource type="PackedScene" uid="uid://blmtq8iq0bfbv" path="res://3D Models/Construction Materials/finale_material2.glb" id="4_4ioqi"]
 [ext_resource type="PackedScene" uid="uid://cr7qsmudjssnm" path="res://3D Models/Construction Materials/finale_material3.glb" id="5_r3hi7"]
 [ext_resource type="PackedScene" uid="uid://10jonbxkt58s" path="res://3D Models/Construction Materials/finale_material4.glb" id="6_3i8oe"]
+[ext_resource type="PackedScene" uid="uid://topti5nsvynu" path="res://3D Models/Buildings/low-poly_city_buildings.glb" id="8_8yw33"]
+[ext_resource type="Texture2D" uid="uid://cy4hacfbui3xy" path="res://3D Models/Buildings/low-poly_city_buildings_3.png" id="9_4ioqi"]
+[ext_resource type="PackedScene" uid="uid://c75mubefos3m7" path="res://Scenes/3D/gun.tscn" id="10_r3hi7"]
+[ext_resource type="AudioStream" uid="uid://cslou5pd60e8o" path="res://Audio/finalespeech.mp3" id="11_uymxd"]
+[ext_resource type="AudioStream" uid="uid://csuynn774epkh" path="res://Audio/wind.mp3" id="12_ber0t"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_4ioqi"]
 sky_top_color = Color(0.88925, 0.885742, 0.881714, 1)
@@ -1851,9 +1856,16 @@ _data = {
 [sub_resource type="BoxShape3D" id="BoxShape3D_lyamy"]
 size = Vector3(3.39996, 10.0864, 3.23245)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r3hi7"]
+albedo_texture = ExtResource("9_4ioqi")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_r3hi7"]
+material = SubResource("StandardMaterial3D_r3hi7")
+
 [node name="Finale Nest" type="Node3D"]
 script = ExtResource("1_brihh")
 levelname = "Finale"
+next_scene = "res://Scenes/Levels/Level5/finale_sniping.tscn"
 helen_dialogue = "res://Dialogue/FinaleHelen.dialogue"
 helen_animation = "Sit"
 
@@ -2097,3 +2109,32 @@ libraries = {
 [node name="CollisionShape3D" type="CollisionShape3D" parent="character_helen/HELEN"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0794373, 4.54321, 0.22081)
 shape = SubResource("BoxShape3D_lyamy")
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("8_8yw33")]
+transform = Transform3D(2.6292, 0, -1.44476, 0, 3, 0, 1.44476, 0, 2.6292, -0.266933, -0.407901, -7.76446)
+
+[node name="Sketchfab_Scene2" parent="." instance=ExtResource("8_8yw33")]
+transform = Transform3D(2.9719, 0, 0.409636, 0, 3, 0, -0.409636, 0, 2.9719, -9.4008, -0.407901, -11.5885)
+
+[node name="Sketchfab_Scene3" parent="." instance=ExtResource("8_8yw33")]
+transform = Transform3D(1.36225, 0, -2.67288, 0, 3, 0, 2.67288, 0, 1.36225, 9.13909, -0.407901, -12.1298)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(13.87, 0, 0, 0, 1, 0, 0, 0, 11.9921, 0, -0.429826, -12.1177)
+mesh = SubResource("PlaneMesh_r3hi7")
+
+[node name="Gun" parent="." instance=ExtResource("10_r3hi7")]
+transform = Transform3D(0.529668, -0.207755, -0.822369, -2.23517e-08, 0.96954, -0.244935, 0.848205, 0.129734, 0.513534, 1.08804, 0.903657, -1.00337)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -0.808945, 0.587884, 0, -0.587884, -0.808945, 0, 2.10921, -6.02761)
+
+[node name="speech" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("11_uymxd")
+autoplay = true
+parameters/looping = true
+
+[node name="wind" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("12_ber0t")
+autoplay = true
+parameters/looping = true

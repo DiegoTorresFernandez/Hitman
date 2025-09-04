@@ -1,4 +1,4 @@
-[gd_scene load_steps=36 format=4 uid="uid://dqjjavx04dumx"]
+[gd_scene load_steps=37 format=4 uid="uid://dqjjavx04dumx"]
 
 [ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/3D/player_camera.tscn" id="1_if80p"]
 [ext_resource type="Script" uid="uid://3048eb4eqv0u" path="res://Scripts/nest_level.gd" id="1_vr8ii"]
@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cdp7soi1fuv0l" path="res://Scenes/3D/clipboard.tscn" id="4_f42d6"]
 [ext_resource type="PackedScene" uid="uid://c75mubefos3m7" path="res://Scenes/3D/gun.tscn" id="5_vr8ii"]
 [ext_resource type="PackedScene" uid="uid://topti5nsvynu" path="res://3D Models/Buildings/low-poly_city_buildings.glb" id="6_mi183"]
+[ext_resource type="AudioStream" uid="uid://c1t7t8h5bk8ih" path="res://Audio/street.mp3" id="9_mi183"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_m0qpg"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
@@ -2116,3 +2117,9 @@ shape = SubResource("BoxShape3D_vr8ii")
 
 [node name="Sketchfab_Scene5" parent="." instance=ExtResource("6_mi183")]
 transform = Transform3D(2.58129, 0, 1.5287, 0, 3, 0, -1.5287, 0, 2.58129, -13.3654, 1.40884, -15.9299)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_mi183")
+volume_db = -20.0
+autoplay = true
+parameters/looping = true

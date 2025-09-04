@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=3 uid="uid://cbmau3wrhwh5n"]
+[gd_scene load_steps=14 format=3 uid="uid://cbmau3wrhwh5n"]
 
 [ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2D/2d_player_camera.tscn" id="1_hs3j8"]
 [ext_resource type="Script" uid="uid://2ksydisxkqgn" path="res://Scripts/sniping_level.gd" id="1_u8h5l"]
@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://c8gl5uyce8ml6" path="res://Images/focustext.png" id="6_6hbmo"]
 [ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="6_57ssv"]
 [ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="7_t5msw"]
+[ext_resource type="AudioStream" uid="uid://8eldv2n52pq7" path="res://Audio/sniping.mp3" id="10_poeg3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qk4kp"]
 size = Vector2(1382.22, 1636.44)
@@ -79,3 +80,9 @@ mesh = SubResource("QuadMesh_q127r")
 [node name="Gunshot" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("7_t5msw")
 volume_db = -25.0
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_poeg3")
+volume_db = -20.0
+autoplay = true
+parameters/looping = true

@@ -1,4 +1,4 @@
-[gd_scene load_steps=44 format=4 uid="uid://dwym6sagjoj5r"]
+[gd_scene load_steps=45 format=4 uid="uid://dwym6sagjoj5r"]
 
 [ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/3D/player_camera.tscn" id="1_cvuvx"]
 [ext_resource type="Script" uid="uid://3048eb4eqv0u" path="res://Scripts/nest_level.gd" id="1_ev0jy"]
@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bopgukbuqraih" path="res://3D Models/Warehouse/warehouse.glb" id="4_36gci"]
 [ext_resource type="PackedScene" uid="uid://p8hjy7qgv0n3" path="res://3D Models/Water tower/water_tower.glb" id="5_dwsju"]
 [ext_resource type="Texture2D" uid="uid://c0frl2xf1n7fn" path="res://Images/concrete.jpg" id="6_rbyle"]
+[ext_resource type="AudioStream" uid="uid://csuynn774epkh" path="res://Audio/wind.mp3" id="8_36gci"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_p1rqq"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
@@ -2126,3 +2127,9 @@ libraries = {
 [node name="CollisionShape3D" type="CollisionShape3D" parent="character_helen/HELEN"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0794373, 4.54321, 0.22081)
 shape = SubResource("BoxShape3D_rbyle")
+
+[node name="wind" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_36gci")
+volume_db = -10.0
+autoplay = true
+parameters/looping = true

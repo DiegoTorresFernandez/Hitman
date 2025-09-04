@@ -1,4 +1,4 @@
-[gd_scene load_steps=35 format=4 uid="uid://b7m7ljvrd74tw"]
+[gd_scene load_steps=36 format=4 uid="uid://b7m7ljvrd74tw"]
 
 [ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/3D/player_camera.tscn" id="1_csvqg"]
 [ext_resource type="Script" uid="uid://3048eb4eqv0u" path="res://Scripts/nest_level.gd" id="1_lu1nn"]
@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://t1pc05vwb2eu" path="res://3D Models/Alley/dark_alley_13.png" id="6_g8nme"]
 [ext_resource type="Texture2D" uid="uid://cpvxnek1426i8" path="res://3D Models/Alley/dark_alley_14.png" id="7_1ojqq"]
 [ext_resource type="Texture2D" uid="uid://bhuxf5nrw1jdf" path="res://3D Models/Alley/dark_alley_15.png" id="8_rmodr"]
+[ext_resource type="AudioStream" uid="uid://c1t7t8h5bk8ih" path="res://Audio/street.mp3" id="10_rmodr"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rmodr"]
 sky_top_color = Color(0.0366329, 0.0532976, 0.0765334, 1)
@@ -2184,3 +2185,9 @@ light_color = Color(0.83157, 0.999545, 1, 1)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.92384, 3.22038, -1.66033)
 light_energy = 0.5
 omni_range = 3.93154
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_rmodr")
+volume_db = -20.0
+autoplay = true
+parameters/looping = true

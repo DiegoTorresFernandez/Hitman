@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://cnf4vab81sj71"]
+[gd_scene load_steps=17 format=3 uid="uid://cnf4vab81sj71"]
 
 [ext_resource type="Script" uid="uid://3048eb4eqv0u" path="res://Scripts/nest_level.gd" id="1_31olb"]
 [ext_resource type="Texture2D" uid="uid://cwrawvul4ca6n" path="res://Images/forestwall.jpg" id="2_7glb1"]
@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://b3tfesf8eb3ve" path="res://3D Models/Mansion/free_-_landscape.glb" id="8_y4suo"]
 [ext_resource type="PackedScene" uid="uid://bwvwd8vdhg6b2" path="res://3D Models/Mansion/rocks.glb" id="9_dnl6j"]
 [ext_resource type="PackedScene" uid="uid://c3fci56c2nsqn" path="res://3D Models/Mansion/lowpoly_tree.glb" id="10_7glb1"]
+[ext_resource type="AudioStream" uid="uid://cu1np8kcemubx" path="res://Audio/forest.mp3" id="12_jt7kn"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_drtc1"]
 sky_top_color = Color(0.0366329, 0.0532976, 0.0765334, 1)
@@ -209,3 +210,9 @@ omni_range = 4096.0
 
 [node name="Mountains" parent="." instance=ExtResource("8_y4suo")]
 transform = Transform3D(-0.0310527, 0, 0.0950565, 0.0202126, 0.0977131, 0.00660299, -0.0928826, 0.0212638, -0.0303426, -0.854951, 0.609775, -10.8612)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("12_jt7kn")
+volume_db = -5.0
+autoplay = true
+parameters/looping = true

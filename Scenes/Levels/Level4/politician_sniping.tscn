@@ -1,4 +1,4 @@
-[gd_scene load_steps=18 format=3 uid="uid://e73ki7fhq8l6"]
+[gd_scene load_steps=19 format=3 uid="uid://e73ki7fhq8l6"]
 
 [ext_resource type="Script" uid="uid://2ksydisxkqgn" path="res://Scripts/sniping_level.gd" id="1_0pdat"]
 [ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2D/2d_player_camera.tscn" id="1_ysecq"]
@@ -9,17 +9,18 @@
 [ext_resource type="PackedScene" uid="uid://dm3edusjs8g88" path="res://Scenes/2D/crosshair.tscn" id="6_kcgta"]
 [ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="7_w7lbd"]
 [ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="8_3engr"]
+[ext_resource type="AudioStream" uid="uid://8eldv2n52pq7" path="res://Audio/sniping.mp3" id="10_3a3s3"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_txy4d"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
 ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
 
-[sub_resource type="Sky" id="Sky_e680l"]
+[sub_resource type="Sky" id="Sky_0pdat"]
 sky_material = SubResource("ProceduralSkyMaterial_txy4d")
 
 [sub_resource type="Environment" id="Environment_cukk6"]
 background_mode = 2
-sky = SubResource("Sky_e680l")
+sky = SubResource("Sky_0pdat")
 tonemap_mode = 2
 glow_enabled = true
 
@@ -45,6 +46,7 @@ center_offset = Vector3(960, 540, 0)
 
 [node name="politician_sniping" type="Node2D"]
 script = ExtResource("1_0pdat")
+next_scene = "res://Scenes/Levels/Level5/finale_nest.tscn"
 current_scene = "res://Scenes/Levels/Level4/politician_sniping.tscn"
 
 [node name="2dPlayer Camera" parent="." instance=ExtResource("1_ysecq")]
@@ -134,3 +136,9 @@ mesh = SubResource("QuadMesh_42e5m")
 [node name="Gunshot" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("8_3engr")
 volume_db = -25.0
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_3a3s3")
+volume_db = -20.0
+autoplay = true
+parameters/looping = true

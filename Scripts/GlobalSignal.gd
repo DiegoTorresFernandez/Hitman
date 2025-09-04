@@ -1,10 +1,16 @@
 extends Node
 
+@warning_ignore("unused_signal")
 signal toggle_clip()
+@warning_ignore("unused_signal")
 signal change_scene(scene_path)
+@warning_ignore("unused_signal")
 signal fade_in()
+@warning_ignore("unused_signal")
 signal fade_out()
+@warning_ignore("unused_signal")
 signal kill(target: CharacterBody2D)
+@warning_ignore("unused_signal")
 signal dialogue_done()
 
 func _ready() -> void:

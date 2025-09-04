@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=3 uid="uid://cebtdi0pl5ohq"]
+[gd_scene load_steps=20 format=3 uid="uid://cebtdi0pl5ohq"]
 
 [ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2D/2d_player_camera.tscn" id="1_a7o86"]
 [ext_resource type="Script" uid="uid://2ksydisxkqgn" path="res://Scripts/sniping_level.gd" id="1_e680l"]
@@ -10,6 +10,7 @@
 [ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="4_obk1a"]
 [ext_resource type="PackedScene" uid="uid://bcujmo43eb3yw" path="res://3D Models/Characters/character_movie.glb" id="4_yrd7h"]
 [ext_resource type="PackedScene" uid="uid://djgldckpp5n26" path="res://Scenes/2D/sniping_character.tscn" id="6_yrd7h"]
+[ext_resource type="AudioStream" uid="uid://8eldv2n52pq7" path="res://Audio/sniping.mp3" id="11_bkmlg"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_bqtyx"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
@@ -169,3 +170,9 @@ mesh = SubResource("QuadMesh_yrd7h")
 [node name="Gunshot" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("4_obk1a")
 volume_db = -25.0
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("11_bkmlg")
+volume_db = -20.0
+autoplay = true
+parameters/looping = true
