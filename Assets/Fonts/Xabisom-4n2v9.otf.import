@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://c4tewwkjo5g8b"
-path="res://.godot/imported/Xabisom-4n2v9.otf-d20785354dee0063870cffd30d00b64c.fontdata"
+path="res://.godot/imported/Xabisom-4n2v9.otf-89602d8ee61a3e66e31da13632222791.fontdata"
 
 [deps]
 
-source_file="res://Fonts/Xabisom-4n2v9.otf"
-dest_files=["res://.godot/imported/Xabisom-4n2v9.otf-d20785354dee0063870cffd30d00b64c.fontdata"]
+source_file="res://Assets/Fonts/Xabisom-4n2v9.otf"
+dest_files=["res://.godot/imported/Xabisom-4n2v9.otf-89602d8ee61a3e66e31da13632222791.fontdata"]
 
 [params]
 
