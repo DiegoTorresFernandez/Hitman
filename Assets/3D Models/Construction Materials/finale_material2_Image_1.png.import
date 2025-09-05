@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dig5evmrwu4v6"
-path.s3tc="res://.godot/imported/finale_material4_Image_0.png-d68189888384483631e71980ff3e064f.s3tc.ctex"
+uid="uid://bcqn65145x5pe"
+path.s3tc="res://.godot/imported/finale_material2_Image_1.png-7fb2bfefea7f9ef9829fddb325b0d713.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "24920f079b813e0cd50ec686d3394b93"
+"md5": "0f15241241e41c3ab2ce84da73146e54"
 }
 
 [deps]
 
-source_file="res://3D Models/Construction Materials/finale_material4_Image_0.png"
-dest_files=["res://.godot/imported/finale_material4_Image_0.png-d68189888384483631e71980ff3e064f.s3tc.ctex"]
+source_file="res://Assets/3D Models/Construction Materials/finale_material2_Image_1.png"
+dest_files=["res://.godot/imported/finale_material2_Image_1.png-7fb2bfefea7f9ef9829fddb325b0d713.s3tc.ctex"]
 
 [params]
 

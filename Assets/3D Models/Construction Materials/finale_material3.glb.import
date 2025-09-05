@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cr7qsmudjssnm"
-path="res://.godot/imported/finale_material3.glb-8eab0317cf9dc32a85f5498ec7e009c3.scn"
+path="res://.godot/imported/finale_material3.glb-af092738ad2146ad38975e1bc79c788a.scn"
 
 [deps]
 
-source_file="res://3D Models/Construction Materials/finale_material3.glb"
-dest_files=["res://.godot/imported/finale_material3.glb-8eab0317cf9dc32a85f5498ec7e009c3.scn"]
+source_file="res://Assets/3D Models/Construction Materials/finale_material3.glb"
+dest_files=["res://.godot/imported/finale_material3.glb-af092738ad2146ad38975e1bc79c788a.scn"]
 
 [params]
 

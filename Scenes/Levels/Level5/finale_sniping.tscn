@@ -2,13 +2,13 @@
 
 [ext_resource type="Script" uid="uid://2ksydisxkqgn" path="res://Scripts/sniping_level.gd" id="1_su5l6"]
 [ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2D/2d_player_camera.tscn" id="1_xmfta"]
-[ext_resource type="Texture2D" uid="uid://l85kcweqlxvv" path="res://Images/finalbot.png" id="2_su5l6"]
+[ext_resource type="Texture2D" uid="uid://l85kcweqlxvv" path="res://Assets/Images/finalbot.png" id="2_su5l6"]
 [ext_resource type="PackedScene" uid="uid://djgldckpp5n26" path="res://Scenes/2D/sniping_character.tscn" id="3_1ksv7"]
-[ext_resource type="Texture2D" uid="uid://1vopb76vwe6" path="res://Images/finaltop.png" id="4_aagsm"]
+[ext_resource type="Texture2D" uid="uid://1vopb76vwe6" path="res://Assets/Images/finaltop.png" id="4_aagsm"]
 [ext_resource type="PackedScene" uid="uid://dm3edusjs8g88" path="res://Scenes/2D/crosshair.tscn" id="5_7xm0n"]
 [ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="6_ktlig"]
-[ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="7_63bhm"]
-[ext_resource type="AudioStream" uid="uid://cslou5pd60e8o" path="res://Audio/finalespeech.mp3" id="9_1ksv7"]
+[ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Assets/Audio/gunshot.mp3" id="7_63bhm"]
+[ext_resource type="AudioStream" uid="uid://cslou5pd60e8o" path="res://Assets/Audio/finalespeech.mp3" id="9_1ksv7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v6b3r"]
 size = Vector2(1960, 576.625)

@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://uxnthmp3w7sd"
-path.s3tc="res://.godot/imported/finale_material3_Image_1.png-09a2276c0f6ef208301409425c2b64f9.s3tc.ctex"
+uid="uid://c6swlbye68rlh"
+path.s3tc="res://.godot/imported/finale_material4_Image_1.png-8d215ec3d81917990fbf97ea25b8e909.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://3D Models/Construction Materials/finale_material3_Image_1.png"
-dest_files=["res://.godot/imported/finale_material3_Image_1.png-09a2276c0f6ef208301409425c2b64f9.s3tc.ctex"]
+source_file="res://Assets/3D Models/Construction Materials/finale_material4_Image_1.png"
+dest_files=["res://.godot/imported/finale_material4_Image_1.png-8d215ec3d81917990fbf97ea25b8e909.s3tc.ctex"]
 
 [params]
 
