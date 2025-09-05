@@ -1,8 +1,8 @@
 [gd_scene load_steps=10 format=3 uid="uid://cdp7soi1fuv0l"]
 
-[ext_resource type="PackedScene" uid="uid://bwpp1d5jslpaw" path="res://3D Models/Files/Clipboard.fbx" id="1_isg0d"]
+[ext_resource type="PackedScene" uid="uid://bwpp1d5jslpaw" path="res://Assets/3D Models/Files/Clipboard.fbx" id="1_isg0d"]
 [ext_resource type="Script" uid="uid://csb4iaq2c18ue" path="res://Scripts/clipboard.gd" id="2_3erst"]
-[ext_resource type="Texture2D" uid="uid://d3klarxjt675x" path="res://Images/Washee.png" id="2_bgsqy"]
+[ext_resource type="Texture2D" uid="uid://d3klarxjt675x" path="res://Assets/Images/Washee.png" id="2_bgsqy"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3erst"]
 albedo_texture = ExtResource("2_bgsqy")

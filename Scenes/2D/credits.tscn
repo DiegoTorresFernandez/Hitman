@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://bha80pb6anstc"]
 
-[ext_resource type="Script" uid="uid://catl6ac3v5xke" path="res://credits.gd" id="1_ojifb"]
-[ext_resource type="FontFile" uid="uid://c4tewwkjo5g8b" path="res://Fonts/Xabisom-4n2v9.otf" id="2_c3jry"]
+[ext_resource type="Script" path="res://credits.gd" id="1_ojifb"]
+[ext_resource type="FontFile" uid="uid://c4tewwkjo5g8b" path="res://Assets/Fonts/Xabisom-4n2v9.otf" id="2_c3jry"]
 
 [sub_resource type="Animation" id="Animation_vggu7"]
 resource_name = "Credits"

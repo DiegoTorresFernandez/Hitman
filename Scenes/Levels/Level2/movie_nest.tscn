@@ -1,13 +1,14 @@
-[gd_scene load_steps=45 format=4 uid="uid://dwym6sagjoj5r"]
+[gd_scene load_steps=47 format=4 uid="uid://dwym6sagjoj5r"]
 
 [ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/3D/player_camera.tscn" id="1_cvuvx"]
 [ext_resource type="Script" uid="uid://3048eb4eqv0u" path="res://Scripts/nest_level.gd" id="1_ev0jy"]
-[ext_resource type="Texture2D" uid="uid://d3klarxjt675x" path="res://Images/Washee.png" id="2_cvuvx"]
+[ext_resource type="Texture2D" uid="uid://d3klarxjt675x" path="res://Assets/Images/Washee.png" id="2_cvuvx"]
+[ext_resource type="Texture2D" uid="uid://bdxc5n3hb0ae6" path="res://Assets/Images/targetglasses.png" id="3_dwsju"]
 [ext_resource type="PackedScene" uid="uid://c75mubefos3m7" path="res://Scenes/3D/gun.tscn" id="3_ev0jy"]
-[ext_resource type="PackedScene" uid="uid://bopgukbuqraih" path="res://3D Models/Warehouse/warehouse.glb" id="4_36gci"]
-[ext_resource type="PackedScene" uid="uid://p8hjy7qgv0n3" path="res://3D Models/Water tower/water_tower.glb" id="5_dwsju"]
-[ext_resource type="Texture2D" uid="uid://c0frl2xf1n7fn" path="res://Images/concrete.jpg" id="6_rbyle"]
-[ext_resource type="AudioStream" uid="uid://csuynn774epkh" path="res://Audio/wind.mp3" id="8_36gci"]
+[ext_resource type="PackedScene" uid="uid://bopgukbuqraih" path="res://Assets/3D Models/Warehouse/warehouse.glb" id="4_36gci"]
+[ext_resource type="PackedScene" uid="uid://p8hjy7qgv0n3" path="res://Assets/3D Models/Water tower/water_tower.glb" id="5_dwsju"]
+[ext_resource type="Texture2D" uid="uid://c0frl2xf1n7fn" path="res://Assets/Images/concrete.jpg" id="6_rbyle"]
+[ext_resource type="AudioStream" uid="uid://csuynn774epkh" path="res://Assets/Audio/wind.mp3" id="8_36gci"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_p1rqq"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
@@ -64,6 +65,9 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_36gci")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p1rqq"]
+albedo_texture = ExtResource("3_dwsju")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mr4h8"]
 resource_name = "Paper"
@@ -1837,6 +1841,7 @@ skeleton = NodePath("")
 
 [node name="Paper" type="MeshInstance3D" parent="Clipboard/Tablet"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0104336, 0.0070717, 0)
+material_override = SubResource("StandardMaterial3D_p1rqq")
 mesh = SubResource("ArrayMesh_m26n7")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_3erst")

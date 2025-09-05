@@ -2,14 +2,14 @@
 
 [ext_resource type="Script" uid="uid://2ksydisxkqgn" path="res://Scripts/sniping_level.gd" id="1_0pdat"]
 [ext_resource type="PackedScene" uid="uid://bakqgjs0f4jq7" path="res://Scenes/2D/2d_player_camera.tscn" id="1_ysecq"]
-[ext_resource type="Texture2D" uid="uid://0iwbe77egtm8" path="res://Images/politicint.png" id="2_0pdat"]
+[ext_resource type="Texture2D" uid="uid://0iwbe77egtm8" path="res://Assets/Images/politicint.png" id="2_0pdat"]
 [ext_resource type="Script" uid="uid://6vax5e01ogyo" path="res://Scripts/npc.gd" id="3_3a3s3"]
-[ext_resource type="PackedScene" uid="uid://bcujmo43eb3yw" path="res://3D Models/Characters/character_movie.glb" id="4_u4q8n"]
-[ext_resource type="Texture2D" uid="uid://br4rugxyc20lf" path="res://Images/politicext.png" id="5_fl1bk"]
+[ext_resource type="PackedScene" uid="uid://bcujmo43eb3yw" path="res://Assets/3D Models/Characters/character_movie.glb" id="4_u4q8n"]
+[ext_resource type="Texture2D" uid="uid://br4rugxyc20lf" path="res://Assets/Images/politicext.png" id="5_fl1bk"]
 [ext_resource type="PackedScene" uid="uid://dm3edusjs8g88" path="res://Scenes/2D/crosshair.tscn" id="6_kcgta"]
 [ext_resource type="Shader" uid="uid://thj5q3govt2m" path="res://Shaders/pixelation.gdshader" id="7_w7lbd"]
-[ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Audio/gunshot.mp3" id="8_3engr"]
-[ext_resource type="AudioStream" uid="uid://8eldv2n52pq7" path="res://Audio/sniping.mp3" id="10_3a3s3"]
+[ext_resource type="AudioStream" uid="uid://74om4k3u2e8r" path="res://Assets/Audio/gunshot.mp3" id="8_3engr"]
+[ext_resource type="AudioStream" uid="uid://8eldv2n52pq7" path="res://Assets/Audio/sniping.mp3" id="10_3a3s3"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_txy4d"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)

@@ -2,14 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://rgjrinvkijdm" path="res://Scenes/3D/player_camera.tscn" id="1_csvqg"]
 [ext_resource type="Script" uid="uid://3048eb4eqv0u" path="res://Scripts/nest_level.gd" id="1_lu1nn"]
-[ext_resource type="Texture2D" uid="uid://dlvsw6nrpavpn" path="res://Images/nightsky.jpeg" id="2_1ojqq"]
+[ext_resource type="Texture2D" uid="uid://dlvsw6nrpavpn" path="res://Assets/Images/nightsky.jpeg" id="2_1ojqq"]
 [ext_resource type="PackedScene" uid="uid://c75mubefos3m7" path="res://Scenes/3D/gun.tscn" id="2_evhbm"]
-[ext_resource type="PackedScene" uid="uid://5t7rana4ef6l" path="res://3D Models/Alley/dark_alley.glb" id="3_lu1nn"]
-[ext_resource type="PackedScene" uid="uid://c5t3ugohfkudd" path="res://3D Models/Van/white_van_-_ps1_low_poly.glb" id="4_evhbm"]
-[ext_resource type="Texture2D" uid="uid://t1pc05vwb2eu" path="res://3D Models/Alley/dark_alley_13.png" id="6_g8nme"]
-[ext_resource type="Texture2D" uid="uid://cpvxnek1426i8" path="res://3D Models/Alley/dark_alley_14.png" id="7_1ojqq"]
-[ext_resource type="Texture2D" uid="uid://bhuxf5nrw1jdf" path="res://3D Models/Alley/dark_alley_15.png" id="8_rmodr"]
-[ext_resource type="AudioStream" uid="uid://c1t7t8h5bk8ih" path="res://Audio/street.mp3" id="10_rmodr"]
+[ext_resource type="PackedScene" uid="uid://5t7rana4ef6l" path="res://Assets/3D Models/Alley/dark_alley.glb" id="3_lu1nn"]
+[ext_resource type="PackedScene" uid="uid://c5t3ugohfkudd" path="res://Assets/3D Models/Van/white_van_-_ps1_low_poly.glb" id="4_evhbm"]
+[ext_resource type="Texture2D" uid="uid://t1pc05vwb2eu" path="res://Assets/3D Models/Alley/dark_alley_13.png" id="6_g8nme"]
+[ext_resource type="Texture2D" uid="uid://cpvxnek1426i8" path="res://Assets/3D Models/Alley/dark_alley_14.png" id="7_1ojqq"]
+[ext_resource type="Texture2D" uid="uid://bhuxf5nrw1jdf" path="res://Assets/3D Models/Alley/dark_alley_15.png" id="8_rmodr"]
+[ext_resource type="AudioStream" uid="uid://c1t7t8h5bk8ih" path="res://Assets/Audio/street.mp3" id="10_rmodr"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rmodr"]
 sky_top_color = Color(0.0366329, 0.0532976, 0.0765334, 1)
