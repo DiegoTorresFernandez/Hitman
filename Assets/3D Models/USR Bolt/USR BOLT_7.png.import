@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://drk7nm0up5gnx"
-path.s3tc="res://.godot/imported/USR BOLT_9.png-86aed1bff8ed2f055275ad36ebf03f7d.s3tc.ctex"
+uid="uid://dse5vp8dp1eqy"
+path.s3tc="res://.godot/imported/USR BOLT_7.png-057df9a3db9c036ddf43f943614e14fe.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "eeccd5af01f526766af8b41598663b3a"
+"md5": "26d774959452aa4cd561a68407d1e1f3"
 }
 
 [deps]
 
-source_file="res://3D Models/USR Bolt/USR BOLT_9.png"
-dest_files=["res://.godot/imported/USR BOLT_9.png-86aed1bff8ed2f055275ad36ebf03f7d.s3tc.ctex"]
+source_file="res://Assets/3D Models/USR Bolt/USR BOLT_7.png"
+dest_files=["res://.godot/imported/USR BOLT_7.png-057df9a3db9c036ddf43f943614e14fe.s3tc.ctex"]
 
 [params]
 

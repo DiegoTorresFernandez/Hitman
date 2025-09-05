@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmjobylmjf7vm"
-path.s3tc="res://.godot/imported/warehouse_1.png-481223c3db2efc741b4b0d52afb03900.s3tc.ctex"
+uid="uid://dlhccurn3v5dy"
+path.s3tc="res://.godot/imported/USR BOLT_2.png-00eef7ddcc32ba271ce49d440f7e6fc7.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "953e9c23b7d3a1312b16501e2fe96715"
+"md5": "c339f8afe95e64232343181e66e61bf6"
 }
 
 [deps]
 
-source_file="res://3D Models/Warehouse/warehouse_1.png"
-dest_files=["res://.godot/imported/warehouse_1.png-481223c3db2efc741b4b0d52afb03900.s3tc.ctex"]
+source_file="res://Assets/3D Models/USR Bolt/USR BOLT_2.png"
+dest_files=["res://.godot/imported/USR BOLT_2.png-00eef7ddcc32ba271ce49d440f7e6fc7.s3tc.ctex"]
 
 [params]
 
@@ -27,8 +27,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=8
-roughness/src_normal="res://Scenes/Levels/Level2/warehouse_2.png"
+roughness/mode=0
+roughness/src_normal=""
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false

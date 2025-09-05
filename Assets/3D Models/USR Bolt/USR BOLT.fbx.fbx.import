@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://de43o7voyp4jm"
-path="res://.godot/imported/USR BOLT.fbx.fbx-5a05e1fe7bd8d3537cb06ee43ff849f0.scn"
+path="res://.godot/imported/USR BOLT.fbx.fbx-caaa114be98df0e73cdb48670f537dc6.scn"
 
 [deps]
 
-source_file="res://3D Models/USR Bolt/USR BOLT.fbx.fbx"
-dest_files=["res://.godot/imported/USR BOLT.fbx.fbx-5a05e1fe7bd8d3537cb06ee43ff849f0.scn"]
+source_file="res://Assets/3D Models/USR Bolt/USR BOLT.fbx.fbx"
+dest_files=["res://.godot/imported/USR BOLT.fbx.fbx-caaa114be98df0e73cdb48670f537dc6.scn"]
 
 [params]
 
