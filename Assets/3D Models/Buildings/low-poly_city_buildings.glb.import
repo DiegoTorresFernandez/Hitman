@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://topti5nsvynu"
-path="res://.godot/imported/low-poly_city_buildings.glb-e5bf50579e4533db085c56cb2ca24613.scn"
+path="res://.godot/imported/low-poly_city_buildings.glb-c580ae27f289f0bbae1435a139c13910.scn"
 
 [deps]
 
-source_file="res://3D Models/Buildings/low-poly_city_buildings.glb"
-dest_files=["res://.godot/imported/low-poly_city_buildings.glb-e5bf50579e4533db085c56cb2ca24613.scn"]
+source_file="res://Assets/3D Models/Buildings/low-poly_city_buildings.glb"
+dest_files=["res://.godot/imported/low-poly_city_buildings.glb-c580ae27f289f0bbae1435a139c13910.scn"]
 
 [params]
 

@@ -2,20 +2,17 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cd3wgxyax8s48"
-path.s3tc="res://.godot/imported/low-poly_city_buildings_1.png-fcdaae40113f11dd45f85ee2a1fdc2c8.s3tc.ctex"
+uid="uid://jp88vg07i2gj"
+path.s3tc="res://.godot/imported/low-poly_city_buildings_3.png-53f6d58d66b4880b38c37d9235088e9c.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={
-"md5": "c4f77715ff18cd4435e87502707f6c50"
-}
 
 [deps]
 
-source_file="res://3D Models/Buildings/low-poly_city_buildings_1.png"
-dest_files=["res://.godot/imported/low-poly_city_buildings_1.png-fcdaae40113f11dd45f85ee2a1fdc2c8.s3tc.ctex"]
+source_file="res://Assets/3D Models/Buildings/low-poly_city_buildings_3.png"
+dest_files=["res://.godot/imported/low-poly_city_buildings_3.png-53f6d58d66b4880b38c37d9235088e9c.s3tc.ctex"]
 
 [params]
 
