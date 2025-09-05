@@ -10,9 +10,13 @@ config_version=5
 
 [application]
 
-config/name="Hitman"
+config/name="HITMAN"
 run/main_scene="uid://qshax4xmbrau"
 config/features=PackedStringArray("4.4", "Forward Plus")
+boot_splash/image="uid://bkpp66ffmuad8"
+config/icon="uid://cwdbrh3h323je"
+config/windows_native_icon="res://Assets/Images/icon.ico"
+boot_splash/minimum_display_time=1000
 
 [autoload]
 
@@ -23,11 +27,14 @@ GlobalSignal="*res://Scripts/GlobalSignal.gd"
 
 window/size/viewport_width=1920
 window/size/viewport_height=1080
+window/size/mode=3
 window/size/resizable=false
+window/size/borderless=true
+window/stretch/mode="canvas_items"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg", "res://addons/project_time_tracker/plugin.cfg")
+enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg", "res://addons/godot_icon/plugin.cfg", "res://addons/project_time_tracker/plugin.cfg")
 
 [input]
 

@@ -1,12 +1,10 @@
 extends Camera2D
 
-# Parameters
-var sway_amplitude: float = 50     # Max sway in pixels
-var sway_amp = sway_amplitude #changes frequently
-var sway_speed: float = 2         # How fast the noise evolves
-var lag_speed: float = 3.0          # Crosshair catch-up speed
+var sway_amplitude: float = 50 # Max sway in pixels
+var sway_amp = sway_amplitude
+var sway_speed: float = 2    # How fast the noise goes
+var lag_speed: float = 3.0   # Crosshair catch-up speed
 
-# Internal state
 var target_position: Vector2
 var time_accumulator: float = 0.0
 var noise := FastNoiseLite.new()
@@ -15,6 +13,8 @@ var focused = false
 var focused_sway = 10
 var FOCUS_TIME = 3
 var MAX_FOCUS_TIME = 3
+
+var has_fired = false
 
 func _ready() -> void:
 	GlobalSignal.emit_signal("fade_out")
@@ -56,7 +56,9 @@ func _process(delta: float) -> void:
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("LMB"):
-		fire()
+		if not has_fired:
+			fire()
+			has_fired = true
 	if event.is_action_pressed("RMB") and FOCUS_TIME >= MAX_FOCUS_TIME:
 		focused = true
 	elif event.is_action_released("RMB"):
