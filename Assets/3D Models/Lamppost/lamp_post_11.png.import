@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ol0r1r8knlhv"
-path.s3tc="res://.godot/imported/lamp_post_13.png-b400e7eb215f0b443a989fb43d25c5c9.s3tc.ctex"
+uid="uid://q8xatmulwbo0"
+path.s3tc="res://.godot/imported/lamp_post_11.png-efe982a1f97003b571901122e08270da.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "5551d9da5838b13d2969404ecdbb95ae"
+"md5": "8168307e65461d829e5a1284c2bf8848"
 }
 
 [deps]
 
-source_file="res://3D Models/Lamppost/lamp_post_13.png"
-dest_files=["res://.godot/imported/lamp_post_13.png-b400e7eb215f0b443a989fb43d25c5c9.s3tc.ctex"]
+source_file="res://Assets/3D Models/Lamppost/lamp_post_11.png"
+dest_files=["res://.godot/imported/lamp_post_11.png-efe982a1f97003b571901122e08270da.s3tc.ctex"]
 
 [params]
 

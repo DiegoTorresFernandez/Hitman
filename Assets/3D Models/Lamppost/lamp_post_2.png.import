@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsw4ks0qjexgq"
-path.s3tc="res://.godot/imported/lamp_post_8.png-b87bf7ee15b04adc767be3e03160d54d.s3tc.ctex"
+uid="uid://dsqukm4v3ypjr"
+path.s3tc="res://.godot/imported/lamp_post_2.png-27f3e6cd93033b5725e8eba5307e3c44.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "83a2a3572060b749bb500329827009bf"
+"md5": "ec6e7643c8d208b05416f32b6c1c0ea3"
 }
 
 [deps]
 
-source_file="res://3D Models/Lamppost/lamp_post_8.png"
-dest_files=["res://.godot/imported/lamp_post_8.png-b87bf7ee15b04adc767be3e03160d54d.s3tc.ctex"]
+source_file="res://Assets/3D Models/Lamppost/lamp_post_2.png"
+dest_files=["res://.godot/imported/lamp_post_2.png-27f3e6cd93033b5725e8eba5307e3c44.s3tc.ctex"]
 
 [params]
 
@@ -23,12 +23,12 @@ compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=1
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=8
-roughness/src_normal="res://3D Models/Lamppost/lamp_post_9.png"
+roughness/mode=1
+roughness/src_normal="res://3D Models/Lamppost/lamp_post_2.png"
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false

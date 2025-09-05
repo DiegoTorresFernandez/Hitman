@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c5th0f2pcwfjw"
-path="res://.godot/imported/lamp_post.glb-5fbd5a91d1c37af267ab8c2088159184.scn"
+path="res://.godot/imported/lamp_post.glb-6e47fe2515de85d42a46ea2d047fa4a6.scn"
 
 [deps]
 
-source_file="res://3D Models/Lamppost/lamp_post.glb"
-dest_files=["res://.godot/imported/lamp_post.glb-5fbd5a91d1c37af267ab8c2088159184.scn"]
+source_file="res://Assets/3D Models/Lamppost/lamp_post.glb"
+dest_files=["res://.godot/imported/lamp_post.glb-6e47fe2515de85d42a46ea2d047fa4a6.scn"]
 
 [params]
 
