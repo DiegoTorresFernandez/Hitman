@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://p8hjy7qgv0n3"
-path="res://.godot/imported/water_tower.glb-c114326498a1fc2413e3ed8ba4fac551.scn"
+path="res://.godot/imported/water_tower.glb-7a6d616689c524310109c1cf7f62f992.scn"
 
 [deps]
 
-source_file="res://3D Models/Water tower/water_tower.glb"
-dest_files=["res://.godot/imported/water_tower.glb-c114326498a1fc2413e3ed8ba4fac551.scn"]
+source_file="res://Assets/3D Models/Water tower/water_tower.glb"
+dest_files=["res://.godot/imported/water_tower.glb-7a6d616689c524310109c1cf7f62f992.scn"]
 
 [params]
 

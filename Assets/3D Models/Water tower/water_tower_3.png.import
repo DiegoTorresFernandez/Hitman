@@ -2,20 +2,17 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dko2bw617mr40"
-path.s3tc="res://.godot/imported/water_tower_3.png-4571a6125e1dd3d7ffc488b68710371a.s3tc.ctex"
+uid="uid://b0qxslmiylkel"
+path.s3tc="res://.godot/imported/water_tower_3.png-b1ee43fc08897998b395f1b24800c52c.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={
-"md5": "0e61783d6e1093400da05c9ca5c4c09a"
-}
 
 [deps]
 
-source_file="res://3D Models/Water tower/water_tower_3.png"
-dest_files=["res://.godot/imported/water_tower_3.png-4571a6125e1dd3d7ffc488b68710371a.s3tc.ctex"]
+source_file="res://Assets/3D Models/Water tower/water_tower_3.png"
+dest_files=["res://.godot/imported/water_tower_3.png-b1ee43fc08897998b395f1b24800c52c.s3tc.ctex"]
 
 [params]
 

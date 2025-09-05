@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b21m72vlngupq"
-path.s3tc="res://.godot/imported/water_tower_2.png-6fe0a998cad4e8e3a5b2366685f9f6f2.s3tc.ctex"
+uid="uid://ddqvwy1rf86j8"
+path.s3tc="res://.godot/imported/water_tower_1.png-3c15c85a657c35df5c41e953ba58cc2d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "93b0f1231ccd2fb023b4bacdfa542525"
+"md5": "05c06365e2f0536b97d3619dff460e45"
 }
 
 [deps]
 
-source_file="res://3D Models/Water tower/water_tower_2.png"
-dest_files=["res://.godot/imported/water_tower_2.png-6fe0a998cad4e8e3a5b2366685f9f6f2.s3tc.ctex"]
+source_file="res://Assets/3D Models/Water tower/water_tower_1.png"
+dest_files=["res://.godot/imported/water_tower_1.png-3c15c85a657c35df5c41e953ba58cc2d.s3tc.ctex"]
 
 [params]
 
@@ -23,12 +23,12 @@ compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/hdr_compression=1
-compress/normal_map=1
+compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=1
-roughness/src_normal="res://Scenes/Levels/Level2/water_tower_2.png"
+roughness/mode=0
+roughness/src_normal=""
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false
