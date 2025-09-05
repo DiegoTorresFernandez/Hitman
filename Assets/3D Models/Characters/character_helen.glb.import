@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c18c1gdu3xexn"
-path="res://.godot/imported/character_helen.glb-c960960c2c888945abbd237b3689ff55.scn"
+path="res://.godot/imported/character_helen.glb-541f28e43bd98870c0f305592a911cf7.scn"
 
 [deps]
 
-source_file="res://3D Models/Characters/character_helen.glb"
-dest_files=["res://.godot/imported/character_helen.glb-c960960c2c888945abbd237b3689ff55.scn"]
+source_file="res://Assets/3D Models/Characters/character_helen.glb"
+dest_files=["res://.godot/imported/character_helen.glb-541f28e43bd98870c0f305592a911cf7.scn"]
 
 [params]
 

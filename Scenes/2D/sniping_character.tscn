@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=3 uid="uid://djgldckpp5n26"]
 
 [ext_resource type="Script" uid="uid://6vax5e01ogyo" path="res://Scripts/npc.gd" id="1_7q5pl"]
-[ext_resource type="PackedScene" uid="uid://hgkfwvoltler" path="res://3D Models/Characters/character_male.glb" id="2_irgby"]
+[ext_resource type="PackedScene" uid="uid://hgkfwvoltler" path="res://Assets/3D Models/Characters/character_male.glb" id="2_irgby"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_bqtyx"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
