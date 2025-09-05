@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bo2kcxbso1qbv"
-path="res://.godot/imported/camping_lantern.glb-a311a6e540cfa17d71e714c5420436f9.scn"
+uid="uid://bwvwd8vdhg6b2"
+path="res://.godot/imported/rocks.glb-1461d14c05096b7852cf1d3105198c44.scn"
 
 [deps]
 
-source_file="res://3D Models/Mansion/camping_lantern.glb"
-dest_files=["res://.godot/imported/camping_lantern.glb-a311a6e540cfa17d71e714c5420436f9.scn"]
+source_file="res://Assets/3D Models/Mansion/rocks.glb"
+dest_files=["res://.godot/imported/rocks.glb-1461d14c05096b7852cf1d3105198c44.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dvibtowsus6wp"
-path="res://.godot/imported/mansion_2.glb-b89d205f1232400313c3016c9fea7fff.scn"
+path="res://.godot/imported/mansion_2.glb-b4f2f7b658a7cfdb827446016178553f.scn"
 
 [deps]
 
-source_file="res://3D Models/Mansion/mansion_2.glb"
-dest_files=["res://.godot/imported/mansion_2.glb-b89d205f1232400313c3016c9fea7fff.scn"]
+source_file="res://Assets/3D Models/Mansion/mansion_2.glb"
+dest_files=["res://.godot/imported/mansion_2.glb-b4f2f7b658a7cfdb827446016178553f.scn"]
 
 [params]
 

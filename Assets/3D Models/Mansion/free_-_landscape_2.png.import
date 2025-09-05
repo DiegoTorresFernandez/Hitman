@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blm6u7l8u5sk"
-path.s3tc="res://.godot/imported/lowpoly_tree_0.png-563a0ac08815dee89ca84170d7d7c20b.s3tc.ctex"
+uid="uid://dgcyjwkskxgs0"
+path.s3tc="res://.godot/imported/free_-_landscape_2.png-3d88a67524af3614e02f3b4de07441d9.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "7a380b7b302c61c926fd94c51f38057c"
+"md5": "4d67916f70de67ec76f506b61954a74f"
 }
 
 [deps]
 
-source_file="res://3D Models/Mansion/lowpoly_tree_0.png"
-dest_files=["res://.godot/imported/lowpoly_tree_0.png-563a0ac08815dee89ca84170d7d7c20b.s3tc.ctex"]
+source_file="res://Assets/3D Models/Mansion/free_-_landscape_2.png"
+dest_files=["res://.godot/imported/free_-_landscape_2.png-3d88a67524af3614e02f3b4de07441d9.s3tc.ctex"]
 
 [params]
 
@@ -23,12 +23,12 @@ compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=1
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=0
-roughness/src_normal=""
+roughness/mode=1
+roughness/src_normal="res://3D Models/Buildings/free_-_landscape_2.png"
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false

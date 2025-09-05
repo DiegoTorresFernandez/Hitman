@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b10f785hox22a"
-path.s3tc="res://.godot/imported/free_-_landscape_1.png-ad05c782c6658fd6af554b4eb7ff7ae5.s3tc.ctex"
+uid="uid://ci73i2cykt6k4"
+path.s3tc="res://.godot/imported/rocks_1.png-fdb93dd4bf64114a724b8dec161b4259.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "4b61d1b851dda05833f764c5d1aa7ff4"
+"md5": "4dd51ae9ef43e2261c96761c3736a072"
 }
 
 [deps]
 
-source_file="res://3D Models/Mansion/free_-_landscape_1.png"
-dest_files=["res://.godot/imported/free_-_landscape_1.png-ad05c782c6658fd6af554b4eb7ff7ae5.s3tc.ctex"]
+source_file="res://Assets/3D Models/Mansion/rocks_1.png"
+dest_files=["res://.godot/imported/rocks_1.png-fdb93dd4bf64114a724b8dec161b4259.s3tc.ctex"]
 
 [params]
 

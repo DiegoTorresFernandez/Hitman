@@ -2,19 +2,19 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dp2lq7ek3xawi"
-path="res://.godot/imported/mansion_2_0.png-3a65b1f710cd0ffa962d515bedd33495.ctex"
+uid="uid://c62fa3brwrmft"
+path="res://.godot/imported/mansion_2_1.png-43a713e7a8132df995bdf0e23c3e3896.ctex"
 metadata={
 "vram_texture": false
 }
 generator_parameters={
-"md5": "2122fedfbd179d98967c929d6b117496"
+"md5": "5f9994a28e8a9f05ad83b3c792573a7f"
 }
 
 [deps]
 
-source_file="res://3D Models/Mansion/mansion_2_0.png"
-dest_files=["res://.godot/imported/mansion_2_0.png-3a65b1f710cd0ffa962d515bedd33495.ctex"]
+source_file="res://Assets/3D Models/Mansion/mansion_2_1.png"
+dest_files=["res://.godot/imported/mansion_2_1.png-43a713e7a8132df995bdf0e23c3e3896.ctex"]
 
 [params]
 

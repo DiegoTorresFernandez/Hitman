@@ -2,24 +2,23 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ci73i2cykt6k4"
-path.s3tc="res://.godot/imported/rocks_1.png-603f7cae74020231c9ca7f4ec7a9fbf3.s3tc.ctex"
+uid="uid://dp2lq7ek3xawi"
+path="res://.godot/imported/mansion_2_0.png-5a8f13052a13edc2a78048fc4c46bdf7.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 generator_parameters={
-"md5": "4dd51ae9ef43e2261c96761c3736a072"
+"md5": "2122fedfbd179d98967c929d6b117496"
 }
 
 [deps]
 
-source_file="res://3D Models/Mansion/rocks_1.png"
-dest_files=["res://.godot/imported/rocks_1.png-603f7cae74020231c9ca7f4ec7a9fbf3.s3tc.ctex"]
+source_file="res://Assets/3D Models/Mansion/mansion_2_0.png"
+dest_files=["res://.godot/imported/mansion_2_0.png-5a8f13052a13edc2a78048fc4c46bdf7.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/hdr_compression=1
@@ -35,4 +34,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=0
+detect_3d/compress_to=1

@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuc708lf26gtb"
-path.s3tc="res://.godot/imported/lowpoly_tree_1.png-f6ffd037df502094e6f5c12fd926c727.s3tc.ctex"
+uid="uid://blm6u7l8u5sk"
+path.s3tc="res://.godot/imported/lowpoly_tree_0.png-dee554601747515b2b104c35870a1e7d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "1a0ff401e31c0cb4f289994d042a6cc1"
+"md5": "7a380b7b302c61c926fd94c51f38057c"
 }
 
 [deps]
 
-source_file="res://3D Models/Mansion/lowpoly_tree_1.png"
-dest_files=["res://.godot/imported/lowpoly_tree_1.png-f6ffd037df502094e6f5c12fd926c727.s3tc.ctex"]
+source_file="res://Assets/3D Models/Mansion/lowpoly_tree_0.png"
+dest_files=["res://.godot/imported/lowpoly_tree_0.png-dee554601747515b2b104c35870a1e7d.s3tc.ctex"]
 
 [params]
 

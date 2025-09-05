@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://c3fci56c2nsqn"
-path="res://.godot/imported/lowpoly_tree.glb-7eb2292d3f15f770711b337d45954647.scn"
+uid="uid://bo2kcxbso1qbv"
+path="res://.godot/imported/camping_lantern.glb-4e404eb54269ca10054435f092798760.scn"
 
 [deps]
 
-source_file="res://3D Models/Mansion/lowpoly_tree.glb"
-dest_files=["res://.godot/imported/lowpoly_tree.glb-7eb2292d3f15f770711b337d45954647.scn"]
+source_file="res://Assets/3D Models/Mansion/camping_lantern.glb"
+dest_files=["res://.godot/imported/camping_lantern.glb-4e404eb54269ca10054435f092798760.scn"]
 
 [params]
 

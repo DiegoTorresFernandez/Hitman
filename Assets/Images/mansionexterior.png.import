@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ypspqo1n7psn"
-path="res://.godot/imported/mansionbackground.png-2981596c46d97353161e727693c53357.ctex"
+uid="uid://cosuwpcu1o7xj"
+path="res://.godot/imported/mansionexterior.png-f721efe2753f0890af12d6dbdc95b7f8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Images/mansionbackground.png"
-dest_files=["res://.godot/imported/mansionbackground.png-2981596c46d97353161e727693c53357.ctex"]
+source_file="res://Assets/Images/mansionexterior.png"
+dest_files=["res://.godot/imported/mansionexterior.png-f721efe2753f0890af12d6dbdc95b7f8.ctex"]
 
 [params]
 
