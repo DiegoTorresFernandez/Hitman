@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cfk2kqwgdeltd"
-path.s3tc="res://.godot/imported/white_van_-_ps1_low_poly_0.png-437b162d0b2be2c15cf0b26f4680636f.s3tc.ctex"
+uid="uid://cpvxnek1426i8"
+path.s3tc="res://.godot/imported/dark_alley_14.png-539ce15cd1d9b05c2e4228001f0baf86.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "d74165b124dd75e0c7de5c54185e4e36"
+"md5": "6b638d3330414b4889ea051fd0136392"
 }
 
 [deps]
 
-source_file="res://3D Models/Van/white_van_-_ps1_low_poly_0.png"
-dest_files=["res://.godot/imported/white_van_-_ps1_low_poly_0.png-437b162d0b2be2c15cf0b26f4680636f.s3tc.ctex"]
+source_file="res://Assets/3D Models/Alley/dark_alley_14.png"
+dest_files=["res://.godot/imported/dark_alley_14.png-539ce15cd1d9b05c2e4228001f0baf86.s3tc.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bwpp1d5jslpaw"
-path="res://.godot/imported/Clipboard.fbx-f534592de15bd0f7dfc4ba2f2479b020.scn"
+path="res://.godot/imported/Clipboard.fbx-f55b788db0154f09582838e440f5a333.scn"
 
 [deps]
 
-source_file="res://3D Models/Files/Clipboard.fbx"
-dest_files=["res://.godot/imported/Clipboard.fbx-f534592de15bd0f7dfc4ba2f2479b020.scn"]
+source_file="res://Assets/3D Models/Files/Clipboard.fbx"
+dest_files=["res://.godot/imported/Clipboard.fbx-f55b788db0154f09582838e440f5a333.scn"]
 
 [params]
 

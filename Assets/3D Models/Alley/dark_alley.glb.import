@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://c5t3ugohfkudd"
-path="res://.godot/imported/white_van_-_ps1_low_poly.glb-22dd2ca54617228f4c5c8e0c179e5f7b.scn"
+uid="uid://5t7rana4ef6l"
+path="res://.godot/imported/dark_alley.glb-1ba17ba0892c18188ac2aa587b6312b3.scn"
 
 [deps]
 
-source_file="res://3D Models/Van/white_van_-_ps1_low_poly.glb"
-dest_files=["res://.godot/imported/white_van_-_ps1_low_poly.glb-22dd2ca54617228f4c5c8e0c179e5f7b.scn"]
+source_file="res://Assets/3D Models/Alley/dark_alley.glb"
+dest_files=["res://.godot/imported/dark_alley.glb-1ba17ba0892c18188ac2aa587b6312b3.scn"]
 
 [params]
 
